@@ -3,31 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO BASE & GEOLOCALIZZAZIONE -->
-    <title>AREM Costruzioni | Impresa Edile Cardito e Napoli</title>
-    <meta name="description" content="AREM Costruzioni S.r.l. a Cardito (Napoli). Specializzati in edilizia residenziale, commerciale, ristrutturazioni chiavi in mano e impianti tecnologici in Campania.">
-    <meta name="keywords" content="Impresa edile Cardito, costruzioni napoli, ristrutturazioni chiavi in mano, impianti tecnologici edili, gruppo iazzetta">
-    <link rel="canonical" href="https://www.aremcostruzioni.it/">
 
-    <!-- METADATI OPEN GRAPH (SOCIAL & WHATSAPP) -->
-    <meta property="og:title" content="AREM Costruzioni | Impresa Edile a Napoli e Provincia">
-    <meta property="og:description" content="Solidità ed Esperienza dal 2007. Costruzioni civili, industriali e ristrutturazioni ad alto efficientamento energetico.">
-    <meta property="og:image" content="https://www.aremcostruzioni.it/img/logo.png">
+    <!-- SEO BASE & GEOLOCALIZZAZIONE -->
+    <title>AREM Costruzioni | Impresa Edile a Cardito (Napoli) e Roma</title>
+    <meta name="description" content="AREM Costruzioni Immobiliare S.r.l.: impresa edile di Cardito (NA) con unità locale a Roma. Edilizia residenziale, commerciale e industriale, ristrutturazioni, demolizione e ricostruzione, impianti tecnologici. Attestazione SOA, ISO 9001 e ISO 45001.">
+    <meta name="keywords" content="impresa edile Cardito, impresa costruzioni Napoli, costruzioni Frattamaggiore, costruzioni Caivano, ristrutturazioni chiavi in mano, demolizione e ricostruzione, impianti tecnologici, classe energetica A4, Gruppo Iazzetta, AREM Costruzioni">
+    <meta name="theme-color" content="#2F3F8E">
+    <link rel="canonical" href="https://www.aremcostruzioni.it/">
+    <link rel="icon" type="image/png" href="./img/logo-blue.png">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="AREM Costruzioni | Costruire il presente, dare forma al futuro">
+    <meta property="og:description" content="Edilizia civile, industriale e commerciale, ristrutturazioni e impianti tecnologici. Esperienza nel settore dal 2007, sedi a Cardito (NA) e Roma.">
+    <meta property="og:image" content="https://www.aremcostruzioni.it/img/galleria/1/web/10.jpg">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
     <meta property="og:url" content="https://www.aremcostruzioni.it/">
 
-    <!-- DATI STRUTTURATI SCHEMA.ORG (LOCAL BUSINESS) -->
+    <!-- DATI STRUTTURATI SCHEMA.ORG -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ConstructionBusiness",
+      "@type": "GeneralContractor",
       "name": "AREM Costruzioni Immobiliare S.r.l.",
       "legalName": "AREM COSTRUZIONI IMMOBILIARE S.R.L.",
-      "image": "https://www.aremcostruzioni.it/img/logo.png",
+      "slogan": "Costruire il presente, dare forma al futuro.",
+      "foundingDate": "2019",
+      "image": "https://www.aremcostruzioni.it/img/galleria/1/web/10.jpg",
+      "logo": "https://www.aremcostruzioni.it/img/logo-blue.png",
       "url": "https://www.aremcostruzioni.it/",
-      "telephone": "+393663509954",
-      "priceRange": "$$$",
+      "telephone": ["+393663509954", "+393392656751"],
+      "email": "gruppoiazzettaarem@libero.it",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Via Pietro Donadio 125",
@@ -36,456 +42,1195 @@
         "postalCode": "80024",
         "addressCountry": "IT"
       },
-      "vatID": "09346531214",
-      "iso6523": "0197:09346531214",
-      "knowsAbout": [
-        "Edilizia Residenziale",
-        "Edilizia Commerciale",
-        "Ristrutturazioni chiavi in mano",
-        "Impianti Tecnologici",
-        "Efficientamento Energetico",
-        "Abbattimento e Ricostruzione"
+      "vatID": "IT09346531214",
+      "sameAs": [
+        "https://www.instagram.com/aremcostruzioni_iazzetta/",
+        "https://www.tiktok.com/@arem_iazzettacostruzioni"
       ],
-      "areaServed": [
-        {
-          "@type": "AdministrativeArea",
-          "name": "Campania"
-        }
-      ]
+      "knowsAbout": ["Edilizia residenziale", "Edilizia commerciale e industriale", "Ristrutturazione e riqualificazione", "Demolizione e ricostruzione", "Impiantistica tecnologica", "Manutenzione impianti", "Efficientamento energetico"],
+      "areaServed": [{ "@type": "AdministrativeArea", "name": "Campania" }, { "@type": "AdministrativeArea", "name": "Lazio" }]
     }
     </script>
 
-    <!-- Tailwind CSS per il design moderno -->
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- Icone pulite -->
+    <!-- Icone -->
     <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Mappa -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+            --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+            --color-brand: #2F3F8E;
+            --color-brand-600: #283677;
+            --color-brand-700: #212C63;
+            --color-brand-900: #151C42;
+            --color-brand-50: #EEF0F8;
+            --color-accent: #E85331;
+            --color-accent-2: #E6366E;
+            --color-paper: #F4F2EE;
+            --color-ink: #1B1F33;
+        }
+    </style>
+
     <style>
-        .filter-btn.active {
-            background-color: #1e40af; /* Blu scuro del logo */
-            color: white;
-            border-color: #1e40af;
+        /* Titoli in stile Company Profile: maiuscolo corsivo, light + bold */
+        .display { font-style: italic; text-transform: uppercase; line-height: 1.04; letter-spacing: -0.01em; }
+        .display b, .display strong { font-weight: 800; }
+        .eyebrow { display: inline-flex; align-items: center; gap: .75rem; font-size: .7rem; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; }
+        .eyebrow::before { content: ""; width: 2rem; height: 2px; background: linear-gradient(90deg, #E85331, #E6366E); }
+        .grad-text { background: linear-gradient(90deg, #E85331, #E6366E); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .grad-bg { background: linear-gradient(90deg, #E85331, #E6366E); }
+
+        /* Barre verticali (motivo del logo / brochure) */
+        .stripes { display: flex; align-items: flex-end; gap: 6px; }
+        .stripes span { display: block; width: 7px; border-radius: 1px; background: linear-gradient(to top, #E85331, #E6366E); transform-origin: bottom; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) both; }
+        .stripes span:nth-child(n) { animation-delay: calc(var(--i) * 60ms); }
+        @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+        .stripes-white span { background: rgba(255,255,255,.18); }
+
+        /* Reveal allo scroll */
+        .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+        .reveal.in { opacity: 1; transform: none; }
+        .reveal-d1 { transition-delay: .1s; } .reveal-d2 { transition-delay: .2s; } .reveal-d3 { transition-delay: .3s; }
+
+        /* Header */
+        #site-header.scrolled { background: rgba(21, 28, 66, .92); backdrop-filter: blur(12px); box-shadow: 0 10px 30px -15px rgba(0,0,0,.5); }
+        #site-header.scrolled .header-inner { height: 4.5rem; }
+
+        /* Filtri progetti */
+        .filter-btn.active { background: #2F3F8E; color: #fff; border-color: #2F3F8E; }
+
+        /* Lightbox */
+        #lightbox .thumbs::-webkit-scrollbar { height: 6px; }
+        #lightbox .thumbs::-webkit-scrollbar-thumb { background: rgba(255,255,255,.25); border-radius: 3px; }
+        .lb-thumb.active { outline: 2px solid #E85331; outline-offset: 2px; opacity: 1; }
+
+        /* Mappa */
+        .leaflet-container { font-family: "Poppins", sans-serif; background: #e9e7e2; }
+        .map-tiles { filter: grayscale(.85) contrast(.95) brightness(1.05); }
+        .leaflet-control-attribution { margin-right: 14px !important; margin-bottom: 6px !important; border-radius: 6px; }
+        html, body { overflow-x: clip; }
+        .map-pin { width: 34px; height: 34px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: linear-gradient(135deg, #E85331, #E6366E); border: 3px solid #fff; box-shadow: 0 6px 16px rgba(0,0,0,.3); display: grid; place-items: center; }
+        .map-pin span { transform: rotate(45deg); color: #fff; font-weight: 700; font-size: 12px; }
+        .map-pin.hq { background: #2F3F8E; }
+        .leaflet-popup-content-wrapper { border-radius: 14px; }
+        .leaflet-popup-content { margin: 14px 16px; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal { opacity: 1; transform: none; transition: none; }
+            .stripes span { animation: none; }
         }
     </style>
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-blue-600 selection:text-white">
+<body class="bg-white text-ink font-sans antialiased selection:bg-accent selection:text-white">
 
-    <!-- HEADER & NAVIGATION -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Logo / Nome Azienda -->
-            <div class="flex items-center gap-3">
-                <a href="#home" class="h-16 flex items-center justify-center">
-                    <img src="./img/logo.png" alt="Logo AREM Costruzioni" class="max-h-full w-auto object-contain transition-all duration-300 hover:scale-115 hover:brightness-110">
-                </a>
-            </div>
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
-                <a href="#home" class="hover:text-blue-400 transition-colors">Home</a>
-                <a href="#certificazioni" class="hover:text-blue-400 transition-colors">Certificazioni</a>
-                <a href="#servizi" class="hover:text-blue-400 transition-colors">Servizi</a>
-                <a href="#portfolio" class="hover:text-blue-400 transition-colors">I Nostri Lavori</a>
-                <a href="#contatti" class="bg-blue-700 text-white px-5 py-2.5 rounded-lg hover:bg-blue-600 transition-colors shadow-lg shadow-blue-700/20">Contatti</a>
+    <!-- ============ HEADER ============ -->
+    <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+        <div class="header-inner max-w-7xl mx-auto px-5 lg:px-8 h-24 flex items-center justify-between transition-all duration-300">
+            <a href="#home" class="h-12 lg:h-14 flex items-center" aria-label="AREM Costruzioni - Home">
+                <img src="./img/logo-white.png" alt="Gruppo Iazzetta - AREM Costruzioni" class="h-full w-auto object-contain">
+            </a>
+            <nav class="hidden lg:flex items-center gap-8 text-[13px] font-medium text-white/85">
+                <a href="#chi-siamo" class="hover:text-white transition-colors">Chi siamo</a>
+                <a href="#servizi" class="hover:text-white transition-colors">Servizi</a>
+                <a href="#metodo" class="hover:text-white transition-colors">Metodo</a>
+                <a href="#progetti" class="hover:text-white transition-colors">Progetti</a>
+                <a href="#certificazioni" class="hover:text-white transition-colors">Certificazioni</a>
+                <a href="#contatti" class="grad-bg text-white px-5 py-2.5 rounded-full font-semibold shadow-lg shadow-accent/30 hover:brightness-110 transition">Richiedi preventivo</a>
+            </nav>
+            <button id="menu-btn" class="lg:hidden text-white p-2 -mr-2" aria-label="Apri menu">
+                <i data-lucide="menu" class="w-7 h-7"></i>
+            </button>
+        </div>
+        <!-- Menu mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-900/97 backdrop-blur-xl border-t border-white/10">
+            <nav class="px-6 py-6 flex flex-col gap-1 text-white text-lg">
+                <a href="#chi-siamo" class="py-3 border-b border-white/10">Chi siamo</a>
+                <a href="#servizi" class="py-3 border-b border-white/10">Servizi</a>
+                <a href="#metodo" class="py-3 border-b border-white/10">Metodo</a>
+                <a href="#progetti" class="py-3 border-b border-white/10">Progetti</a>
+                <a href="#certificazioni" class="py-3 border-b border-white/10">Certificazioni</a>
+                <a href="#contatti" class="mt-4 grad-bg text-center rounded-full py-3 font-semibold">Richiedi preventivo</a>
             </nav>
         </div>
     </header>
 
-    <!-- HERO SECTION -->
-    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
-        <div class="absolute inset-0 z-0 bg-[url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center opacity-35"></div>
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent z-0"></div>
+    <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="relative min-h-screen bg-brand overflow-hidden flex items-center">
+        <!-- decoro -->
+        <div class="absolute inset-0 opacity-[0.07] pointer-events-none" style="background-image: repeating-linear-gradient(90deg, #fff 0 1px, transparent 1px 120px);"></div>
+        <div class="absolute -left-40 -bottom-40 w-[600px] h-[600px] rounded-full bg-accent-2/20 blur-[140px] pointer-events-none"></div>
 
-        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center space-y-8">
-            <span class="inline-flex items-center gap-2 bg-blue-500/10 border border-blue-500/30 text-blue-400 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest animate-pulse">
-                <i data-lucide="shield-check" class="w-4 h-4"></i> Qualità e Sicurezza dal 2007
-            </span>
-            <!-- H1 Ottimizzato lato SEO per indicizzazione locale -->
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-none my-0">
-                AREM Costruzioni S.r.l. 			
-            </h1>
-			<h2 class="text-2xl sm:text-3xl lg:text-4xl ">
-				<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Solidità ed esperienza al tuo servizio</span>
-			</h2> 
-            <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto font-light">
-                AREM Costruzioni Immobiliare S.r.l. realizza complessi edili con i più alti standard qualitativi, di sicurezza e innovazione strutturale.
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-                <a href="#portfolio" class="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-white font-medium px-8 py-4 rounded-xl border border-slate-700 transition-all flex items-center justify-center gap-2">
-                    Vedi Realizzazioni <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-                <a href="#contatti" class="w-full sm:w-auto bg-blue-700 hover:bg-blue-600 text-white font-medium px-8 py-4 rounded-xl shadow-xl shadow-blue-700/20 transition-all text-center">
-                    Richiedi un Sopralluogo
-                </a>
+        <div class="relative z-10 max-w-7xl mx-auto px-5 lg:px-8 pt-32 pb-20 grid lg:grid-cols-12 gap-12 items-center w-full">
+            <div class="lg:col-span-6 text-white space-y-8">
+                <span class="eyebrow text-white/80">Impresa edile · Cardito (NA) · Roma</span>
+                <h1 class="display text-[2.6rem] sm:text-6xl xl:text-7xl font-light">
+                    <span class="sr-only">AREM Costruzioni Immobiliare S.r.l. – </span>
+                    Costruire<br>il presente,<br><b>dare forma<br>al <span class="grad-text pr-2">futuro.</span></b>
+                </h1>
+                <p class="text-white/75 text-lg max-w-xl font-light leading-relaxed">
+                    Edilizia civile, industriale e commerciale: nuove costruzioni, ristrutturazioni, riqualificazione energetica e impianti tecnologici. <strong class="text-white font-medium">Un unico interlocutore, dalla valutazione alla consegna.</strong>
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#progetti" class="group grad-bg text-white font-semibold px-8 py-4 rounded-full shadow-xl shadow-accent/30 flex items-center justify-center gap-2 hover:brightness-110 transition">
+                        Scopri i progetti <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#contatti" class="border border-white/30 text-white font-medium px-8 py-4 rounded-full hover:bg-white hover:text-brand transition flex items-center justify-center gap-2">
+                        <i data-lucide="hard-hat" class="w-4 h-4"></i> Richiedi un sopralluogo
+                    </a>
+                </div>
+                <div class="flex flex-wrap gap-x-6 gap-y-2 pt-4 text-[11px] tracking-[0.2em] uppercase text-white/60 font-medium">
+                    <span class="flex items-center gap-2"><i data-lucide="badge-check" class="w-4 h-4 text-accent"></i>SOA OG1 Classifica IV</span>
+                    <span class="flex items-center gap-2"><i data-lucide="badge-check" class="w-4 h-4 text-accent"></i>ISO 9001</span>
+                    <span class="flex items-center gap-2"><i data-lucide="badge-check" class="w-4 h-4 text-accent"></i>ISO 45001</span>
+                    <span class="flex items-center gap-2"><i data-lucide="badge-check" class="w-4 h-4 text-accent"></i>White List</span>
+                </div>
+            </div>
+
+            <!-- Collage fotografico -->
+            <div class="lg:col-span-6 relative h-[460px] sm:h-[560px] hidden md:block">
+                <div class="absolute right-0 top-0 w-[68%] h-[82%] rounded-[28px] overflow-hidden shadow-2xl shadow-black/40">
+                    <img src="./img/galleria/2/web/1.jpg" alt="Complesso residenziale realizzato da AREM Costruzioni" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute left-0 bottom-0 w-[52%] h-[56%] rounded-[28px] overflow-hidden shadow-2xl shadow-black/40 ring-8 ring-brand">
+                    <img src="./img/galleria/1/web/10.jpg" alt="Piscina esterna Roslau Life Beauty & SPA" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute right-6 -bottom-2 stripes" aria-hidden="true">
+                    <span style="--i:0;height:40px"></span><span style="--i:1;height:62px"></span><span style="--i:2;height:84px"></span><span style="--i:3;height:106px"></span><span style="--i:4;height:128px"></span><span style="--i:5;height:150px"></span><span style="--i:6;height:172px"></span><span style="--i:7;height:194px"></span>
+                </div>
+                <div class="absolute left-[8%] top-[14%] bg-white rounded-2xl px-5 py-4 shadow-2xl flex items-center gap-4">
+                    <div class="text-4xl font-extrabold italic text-brand leading-none">A4</div>
+                    <div class="text-[10px] uppercase tracking-[0.18em] text-slate-500 leading-snug">Classe energetica<br>indicata nei nostri<br>complessi residenziali</div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#numeri" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/50 hover:text-white transition animate-bounce" aria-label="Scorri">
+            <i data-lucide="chevrons-down" class="w-6 h-6"></i>
+        </a>
+    </section>
+
+    <!-- ============ NUMERI ============ -->
+    <section id="numeri" class="relative bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid grid-cols-2 md:grid-cols-5 gap-y-10 gap-x-6">
+            <div class="reveal text-center md:text-left">
+                <div class="text-4xl lg:text-5xl font-extrabold italic text-brand"><span class="counter" data-to="2007" data-plain>2007</span></div>
+                <p class="mt-2 text-xs uppercase tracking-[0.15em] text-slate-500 leading-relaxed">Inizio attività<br>nelle costruzioni</p>
+            </div>
+            <div class="reveal reveal-d1 text-center md:text-left">
+                <div class="text-4xl lg:text-5xl font-extrabold italic text-brand"><span class="counter" data-to="2019" data-plain>2019</span></div>
+                <p class="mt-2 text-xs uppercase tracking-[0.15em] text-slate-500 leading-relaxed">Nasce AREM Costruzioni<br>Immobiliare S.r.l.</p>
+            </div>
+            <div class="reveal reveal-d2 text-center md:text-left">
+                <div class="text-4xl lg:text-5xl font-extrabold italic grad-text"><span class="counter" data-to="72">72</span></div>
+                <p class="mt-2 text-xs uppercase tracking-[0.15em] text-slate-500 leading-relaxed">Unità abitative<br>realizzate e in corso</p>
+            </div>
+            <div class="reveal reveal-d3 text-center md:text-left">
+                <div class="text-4xl lg:text-5xl font-extrabold italic text-brand"><span class="counter" data-to="4">4</span></div>
+                <p class="mt-2 text-xs uppercase tracking-[0.15em] text-slate-500 leading-relaxed">Categorie di<br>qualificazione SOA</p>
+            </div>
+            <div class="reveal reveal-d3 text-center md:text-left col-span-2 md:col-span-1">
+                <div class="text-4xl lg:text-5xl font-extrabold italic text-brand"><span class="counter" data-to="2">2</span></div>
+                <p class="mt-2 text-xs uppercase tracking-[0.15em] text-slate-500 leading-relaxed">Sedi operative:<br>Cardito (NA) e Roma</p>
             </div>
         </div>
     </section>
 
-    <!-- SEZIONE CERTIFICAZIONI -->
-<section id="certificazioni" class="py-16 bg-slate-900 border-y border-slate-800">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-reveal opacity-0 translate-y-10 transition-all duration-1000 ease-out">
-    <div class="text-center mb-12">
-        <h2 class="text-xs font-bold text-blue-500 uppercase tracking-widest mb-2">Le Nostre Garanzie</h2>
-        <p class="text-3xl font-bold text-white tracking-tight">Azienda Certificata</p>
-    </div>
-    
-    <div class="flex flex-wrap items-center justify-center gap-8 lg:gap-12">
-        <!-- Argenta SOA -->
-        <div class="flex items-center justify-center p-6 bg-slate-300 rounded-2xl border border-slate-400/60 hover:border-blue-500 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300 w-80 h-64 group">
-            <img src="./img/certificazioni/argenta_soa.png" alt="ARGENTASOA logo" class="max-h-full max-w-full w-auto object-contain group-hover:scale-115 transition-transform duration-300">
-        </div>
-        
-        <!-- ISO 9001:2015 -->
-        <div class="flex items-center justify-center p-6 bg-slate-300 rounded-2xl border border-slate-400/60 hover:border-blue-500 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300 w-80 h-64 group">
-            <img src="./img/certificazioni/iso_9001.png" alt="ISO 9001 logo" class="h-48 max-w-full w-auto object-contain group-hover:scale-115 transition-transform duration-300">
-        </div>
-
-        <!-- CERT IND UNI EN ISO 45001 -->
-        <div class="flex items-center justify-center p-6 bg-slate-300 rounded-2xl border border-slate-400/60 hover:border-blue-500 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300 w-80 h-64 group">
-            <img src="./img/certificazioni/cert_ind.png" alt="CERT IND logo" class="h-48 max-w-full w-auto object-contain group-hover:scale-115 transition-transform duration-300">
-        </div>
-    </div>
-</div>
-</section>
-
-    <!-- SERVIZI & LAVORI EFFETTUATI -->
-    <section id="servizi" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 scroll-reveal opacity-0 translate-y-10 transition-all duration-1000 ease-out">
-            <h2 class="text-xs font-bold text-blue-500 uppercase tracking-widest">Cosa Facciamo</h2>
-            <p class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Competenze Settoriali</p>
-            <p class="text-slate-400 font-light">Operiamo con codice ATECO 41.20.00, coprendo l'intero spettro dell'edilizia moderna e dell'impiantistica.</p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 scroll-reveal opacity-0 translate-y-10 transition-all duration-1000 ease-out delay-100">
-            <!-- Colonna 1: Edilizia Residenziale -->
-            <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800 hover:border-blue-500/50 transition-all duration-300 group flex flex-col">
-                <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-700 transition-colors">
-                    <i data-lucide="home" class="w-6 h-6 text-blue-400 group-hover:text-white"></i>
+    <!-- ============ CHI SIAMO ============ -->
+    <section id="chi-siamo" class="bg-paper py-24 lg:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-14 items-center">
+                <div class="lg:col-span-6 space-y-7 reveal">
+                    <span class="eyebrow text-accent">01 · Identità aziendale</span>
+                    <h2 class="display text-4xl sm:text-5xl text-brand font-light">Un'impresa nata<br>da una storia familiare,<br><b>cresciuta cantiere<br>dopo cantiere.</b></h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        <strong class="text-ink">AREM Costruzioni Immobiliare S.r.l.</strong> opera nei settori dell'edilizia civile, industriale e commerciale, realizzando nuove costruzioni, ristrutturazioni, interventi di riqualificazione e impianti tecnologici.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Ogni intervento nasce da una gestione coordinata delle risorse, delle maestranze, dei fornitori e delle fasi di cantiere. Con sede principale a <strong class="text-ink">Cardito</strong>, in provincia di Napoli, e un'unità locale a <strong class="text-ink">Roma</strong>, mettiamo a disposizione dei committenti una struttura flessibile, capace di operare in contesti e territori differenti.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Il nostro obiettivo è realizzare opere e servizi che durino nel tempo, valorizzando ogni progetto attraverso <strong class="text-ink">qualità, affidabilità e innovazione</strong>.
+                    </p>
                 </div>
-                <h3 class="text-xl font-bold text-white mb-3">Edilizia Residenziale</h3>
-                <p class="text-slate-400 text-sm leading-relaxed font-light">Costruzione di complessi residenziali, ville e appartamenti chiavi in mano, integrando tecnologie antisismiche e soluzioni ad alto efficientamento energetico.</p>
+                <div class="lg:col-span-6 relative h-[520px] reveal reveal-d2">
+                    <img src="./img/foto/squadra-cantiere.jpg" alt="Squadra AREM al lavoro in cantiere" class="absolute right-0 top-0 w-[70%] h-[78%] object-cover rounded-[28px] shadow-xl" loading="lazy">
+                    <img src="./img/foto/posa-cartongesso.jpg" alt="Posa di sistemi a secco" class="absolute left-0 bottom-0 w-[48%] h-[55%] object-cover rounded-[28px] shadow-xl ring-8 ring-paper" loading="lazy">
+                    <div class="absolute left-4 top-6 stripes" aria-hidden="true">
+                        <span style="--i:0;height:30px"></span><span style="--i:1;height:50px"></span><span style="--i:2;height:70px"></span><span style="--i:3;height:90px"></span><span style="--i:4;height:110px"></span>
+                    </div>
+                </div>
             </div>
 
-            <!-- Colonna 2: Edilizia Commerciale -->
-            <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800 hover:border-blue-500/50 transition-all duration-300 group flex flex-col">
-                <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-700 transition-colors">
-                    <i data-lucide="building-2" class="w-6 h-6 text-blue-400 group-hover:text-white"></i>
+            <!-- La nostra storia -->
+            <div class="mt-28">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14 reveal">
+                    <div class="space-y-4">
+                        <span class="eyebrow text-accent">02 · La nostra storia</span>
+                        <h3 class="display text-3xl sm:text-4xl text-brand font-light">Un'esperienza <b>che diventa futuro.</b></h3>
+                    </div>
+                    <p class="text-slate-500 max-w-md text-sm leading-relaxed">Le origini di AREM affondano in una storia familiare fatta di sacrificio, intraprendenza e spirito imprenditoriale.</p>
                 </div>
-                <h3 class="text-xl font-bold text-white mb-3">Edilizia Commerciale</h3>
-                <p class="text-slate-400 text-sm leading-relaxed font-light">Realizzazione di strutture commerciali, industriali, uffici, centri wellness & SPA e complessi ricettivi, studiati per coniugare l'ottimizzazione logistica con il massimo comfort e design.</p>
+
+                <div class="relative">
+                    <div class="hidden md:block absolute top-[11px] left-0 right-0 h-[2px] grad-bg opacity-60"></div>
+                    <div class="grid md:grid-cols-4 gap-10 md:gap-8">
+                        <div class="relative reveal">
+                            <div class="w-6 h-6 rounded-full bg-white border-4 border-accent relative z-10"></div>
+                            <h4 class="mt-6 text-xl font-extrabold italic uppercase text-brand">Le origini</h4>
+                            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Il nonno dell'attuale amministratore muove i primi passi nell'edilizia, lavorando presso un'impresa di costruzioni, prima di dedicarsi alla panificazione. Un'eredità professionale e umana destinata a rinascere.</p>
+                        </div>
+                        <div class="relative reveal reveal-d1">
+                            <div class="w-6 h-6 rounded-full bg-white border-4 border-accent relative z-10"></div>
+                            <h4 class="mt-6 text-xl font-extrabold italic uppercase text-brand">2007</h4>
+                            <p class="mt-3 text-sm text-slate-600 leading-relaxed">L'attuale amministratore avvia un percorso autonomo nel settore delle costruzioni, mettendosi in gioco in prima persona e maturando la necessità di integrare edilizia e impiantistica.</p>
+                        </div>
+                        <div class="relative reveal reveal-d2">
+                            <div class="w-6 h-6 rounded-full bg-white border-4 border-accent relative z-10"></div>
+                            <h4 class="mt-6 text-xl font-extrabold italic uppercase text-brand">2019</h4>
+                            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Nasce AREM Costruzioni Immobiliare S.r.l.: una struttura essenziale, un gruppo ristretto di collaboratori e un obiettivo preciso, crescere fino a diventare una realtà organizzata e competitiva.</p>
+                        </div>
+                        <div class="relative reveal reveal-d3">
+                            <div class="w-6 h-6 rounded-full grad-bg relative z-10 ring-4 ring-accent/20"></div>
+                            <h4 class="mt-6 text-xl font-extrabold italic uppercase grad-text inline-block">Oggi</h4>
+                            <p class="mt-3 text-sm text-slate-600 leading-relaxed">Organico ampliato e competenze diversificate: residenziale, commerciale e industriale, riqualificazione, manutenzione e impiantistica, con formazione continua e ricerca tecnologica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <blockquote class="mt-20 bg-brand text-white rounded-[28px] p-10 lg:p-14 relative overflow-hidden reveal">
+                    <i data-lucide="quote" class="w-12 h-12 text-accent mb-6"></i>
+                    <p class="display text-2xl sm:text-3xl font-light max-w-4xl normal-case">Alcune storie non iniziano con la nascita di un'impresa: nascono molto prima, da un'idea, da un'esperienza e <b>dal desiderio di lasciare qualcosa di concreto alle generazioni future.</b></p>
+                    <div class="absolute right-10 bottom-0 stripes stripes-white hidden sm:flex" aria-hidden="true">
+                        <span style="--i:0;height:40px"></span><span style="--i:1;height:70px"></span><span style="--i:2;height:100px"></span><span style="--i:3;height:130px"></span><span style="--i:4;height:160px"></span><span style="--i:5;height:190px"></span>
+                    </div>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ MISSION / VISION / VALORI ============ -->
+    <section class="bg-brand-900 text-white py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute -right-40 top-0 w-[500px] h-[500px] rounded-full bg-brand/60 blur-[120px] pointer-events-none"></div>
+        <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+            <span class="eyebrow text-white/70 reveal">03 · Mission e Vision</span>
+            <div class="grid md:grid-cols-2 gap-6 mt-10">
+                <div class="reveal rounded-[28px] bg-white/5 border border-white/10 p-10 hover:bg-white/[0.08] transition">
+                    <div class="w-12 h-12 rounded-2xl grad-bg grid place-items-center mb-8"><i data-lucide="target" class="w-6 h-6"></i></div>
+                    <h3 class="display text-3xl font-extrabold">Mission</h3>
+                    <p class="mt-5 text-lg text-white/85 font-light leading-relaxed">Realizzare opere e servizi capaci di rispondere alle esigenze delle persone e dei committenti, integrando competenze tecniche, organizzazione e tecnologie costruttive evolute.</p>
+                    <p class="mt-4 text-sm text-white/55">Lavoriamo affinché ogni intervento contribuisca alla funzionalità, al comfort e alla durabilità degli edifici.</p>
+                </div>
+                <div class="reveal reveal-d1 rounded-[28px] bg-white/5 border border-white/10 p-10 hover:bg-white/[0.08] transition">
+                    <div class="w-12 h-12 rounded-2xl grad-bg grid place-items-center mb-8"><i data-lucide="telescope" class="w-6 h-6"></i></div>
+                    <h3 class="display text-3xl font-extrabold">Vision</h3>
+                    <p class="mt-5 text-lg text-white/85 font-light leading-relaxed">Contribuire all'evoluzione del settore delle costruzioni attraverso un modello di impresa responsabile, orientato alla formazione continua, all'innovazione e all'efficienza energetica.</p>
+                    <p class="mt-4 text-sm text-white/55">Creando valore nel tempo per i clienti e per il territorio.</p>
+                </div>
             </div>
 
-            <!-- Colonna 3: Lista Lavori -->
-            <div class="bg-slate-900 p-8 rounded-2xl border border-blue-900/50 shadow-[0_0_30px_-10px_rgba(37,99,235,0.2)] lg:col-span-3 mt-8">
-                <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-3 border-b border-slate-800 pb-4">
-                    <i data-lucide="hammer" class="text-blue-500"></i> Dettaglio Interventi e Opere
-                </h3>
-                <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 text-slate-300">
-                    <li class="group flex items-start gap-3 bg-slate-950/50 p-4 rounded-xl border border-slate-800/50 hover:border-blue-500/50 hover:-translate-y-0.5 hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.2)] transition-all duration-300">
-                        <div class="mt-1 w-2 h-2 rounded-full bg-blue-500 shrink-0 group-hover:scale-150 transition-transform duration-300"></div>
-                        <div>
-                            <strong class="text-white text-sm tracking-wide">IMPIANTI TECNOLOGICI</strong>
-                            <p class="font-light text-xs text-slate-400 mt-1">Soluzioni innovative che aumentano l'efficienza di un'abitazione.</p>
+            <div class="mt-24">
+                <div class="space-y-4 reveal">
+                    <span class="eyebrow text-white/70">04 · I nostri valori</span>
+                    <h3 class="display text-3xl sm:text-4xl font-light">I principi <b>su cui costruiamo.</b></h3>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-12">
+                    <div class="reveal group p-7 rounded-3xl border border-white/10 hover:border-accent/60 hover:-translate-y-1 transition duration-300">
+                        <span class="text-xs text-white/40 font-mono">01</span>
+                        <i data-lucide="gem" class="w-8 h-8 text-accent my-5"></i>
+                        <h4 class="font-bold italic uppercase tracking-wide">Qualità</h4>
+                        <p class="mt-3 text-sm text-white/60 leading-relaxed">Curiamo ogni fase, dalla scelta dei materiali alla posa e alle finiture.</p>
+                    </div>
+                    <div class="reveal reveal-d1 group p-7 rounded-3xl border border-white/10 hover:border-accent/60 hover:-translate-y-1 transition duration-300">
+                        <span class="text-xs text-white/40 font-mono">02</span>
+                        <i data-lucide="lightbulb" class="w-8 h-8 text-accent my-5"></i>
+                        <h4 class="font-bold italic uppercase tracking-wide">Innovazione</h4>
+                        <p class="mt-3 text-sm text-white/60 leading-relaxed">Approfondiamo materiali, tecnologie e metodologie per edifici più performanti.</p>
+                    </div>
+                    <div class="reveal reveal-d2 group p-7 rounded-3xl border border-white/10 hover:border-accent/60 hover:-translate-y-1 transition duration-300">
+                        <span class="text-xs text-white/40 font-mono">03</span>
+                        <i data-lucide="clipboard-check" class="w-8 h-8 text-accent my-5"></i>
+                        <h4 class="font-bold italic uppercase tracking-wide">Responsabilità</h4>
+                        <p class="mt-3 text-sm text-white/60 leading-relaxed">Ogni commessa gestita con professionalità e attenzione alla pianificazione.</p>
+                    </div>
+                    <div class="reveal reveal-d3 group p-7 rounded-3xl border border-white/10 hover:border-accent/60 hover:-translate-y-1 transition duration-300">
+                        <span class="text-xs text-white/40 font-mono">04</span>
+                        <i data-lucide="hard-hat" class="w-8 h-8 text-accent my-5"></i>
+                        <h4 class="font-bold italic uppercase tracking-wide">Sicurezza</h4>
+                        <p class="mt-3 text-sm text-white/60 leading-relaxed">La tutela delle persone e l'organizzazione del cantiere al centro del nostro operato.</p>
+                    </div>
+                    <div class="reveal reveal-d3 group p-7 rounded-3xl border border-white/10 hover:border-accent/60 hover:-translate-y-1 transition duration-300">
+                        <span class="text-xs text-white/40 font-mono">05</span>
+                        <i data-lucide="leaf" class="w-8 h-8 text-accent my-5"></i>
+                        <h4 class="font-bold italic uppercase tracking-wide">Sostenibilità</h4>
+                        <p class="mt-3 text-sm text-white/60 leading-relaxed">Soluzioni per contenere i consumi e ridurre l'impatto ambientale degli edifici.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVIZI ============ -->
+    <section id="servizi" class="bg-white py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-8 items-end mb-16 reveal">
+                <div class="space-y-5">
+                    <span class="eyebrow text-accent">05 · Aree di intervento</span>
+                    <h2 class="display text-4xl sm:text-5xl text-brand font-light">Competenze diverse,<br><b>un'unica visione costruttiva.</b></h2>
+                </div>
+                <p class="text-slate-600 leading-relaxed lg:pl-10">AREM integra competenze edili e impiantistiche per rispondere alle specifiche necessità di ogni commessa: dalla costruzione alla trasformazione degli immobili, fino alle attività di manutenzione.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- card -->
+                <article class="reveal group relative rounded-[28px] overflow-hidden h-[440px] bg-brand-900">
+                    <img src="./img/foto/cucina-finita.jpg" alt="Edilizia residenziale" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 group-hover:opacity-60 transition duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-900 via-brand-900/40 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white">
+                        <span class="text-xs font-mono text-accent">01</span>
+                        <h3 class="display text-2xl font-extrabold mt-1">Edilizia<br>residenziale</h3>
+                        <p class="mt-3 text-sm text-white/75 leading-relaxed max-h-0 opacity-0 group-hover:max-h-40 group-hover:opacity-100 transition-all duration-500 overflow-hidden">Realizzazione e completamento di complessi immobiliari, appartamenti e ville private, con attenzione alla distribuzione degli spazi, al comfort abitativo e alle prestazioni dell'involucro.</p>
+                    </div>
+                </article>
+                <article class="reveal reveal-d1 group relative rounded-[28px] overflow-hidden h-[440px] bg-brand-900">
+                    <img src="./img/foto/commerciale-reception.jpg" alt="Edilizia commerciale e industriale" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 group-hover:opacity-60 transition duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-900 via-brand-900/40 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white">
+                        <span class="text-xs font-mono text-accent">02</span>
+                        <h3 class="display text-2xl font-extrabold mt-1">Edilizia commerciale<br>e industriale</h3>
+                        <p class="mt-3 text-sm text-white/75 leading-relaxed max-h-0 opacity-0 group-hover:max-h-40 group-hover:opacity-100 transition-all duration-500 overflow-hidden">Costruzione, allestimento e trasformazione di immobili destinati ad attività produttive, commerciali e di servizio, compresi centri dedicati al benessere.</p>
+                    </div>
+                </article>
+                <article class="reveal reveal-d2 group relative rounded-[28px] overflow-hidden h-[440px] bg-brand-900">
+                    <img src="./img/foto/ristrutturazione.jpg" alt="Ristrutturazione e riqualificazione" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 group-hover:opacity-60 transition duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-900 via-brand-900/40 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white">
+                        <span class="text-xs font-mono text-accent">03</span>
+                        <h3 class="display text-2xl font-extrabold mt-1">Ristrutturazione<br>e riqualificazione</h3>
+                        <p class="mt-3 text-sm text-white/75 leading-relaxed max-h-0 opacity-0 group-hover:max-h-40 group-hover:opacity-100 transition-all duration-500 overflow-hidden">Recupero e valorizzazione del patrimonio esistente con interventi mirati al miglioramento estetico, funzionale, impiantistico ed energetico degli immobili.</p>
+                    </div>
+                </article>
+                <article class="reveal group relative rounded-[28px] overflow-hidden h-[440px] bg-brand-900">
+                    <img src="./img/foto/demolizione.jpg" alt="Demolizione e ricostruzione" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 group-hover:opacity-60 transition duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-900 via-brand-900/40 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white">
+                        <span class="text-xs font-mono text-accent">04</span>
+                        <h3 class="display text-2xl font-extrabold mt-1">Demolizione<br>e ricostruzione</h3>
+                        <p class="mt-3 text-sm text-white/75 leading-relaxed max-h-0 opacity-0 group-hover:max-h-40 group-hover:opacity-100 transition-all duration-500 overflow-hidden">Gestione delle opere di demolizione, degli scavi e delle successive lavorazioni di ricostruzione, in funzione delle caratteristiche del progetto.</p>
+                    </div>
+                </article>
+                <article class="reveal reveal-d1 group relative rounded-[28px] overflow-hidden h-[440px] bg-brand-900">
+                    <img src="./img/foto/impianti.jpg" alt="Impiantistica tecnologica" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 group-hover:opacity-60 transition duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-900 via-brand-900/40 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white">
+                        <span class="text-xs font-mono text-accent">05</span>
+                        <h3 class="display text-2xl font-extrabold mt-1">Impiantistica<br>tecnologica</h3>
+                        <p class="mt-3 text-sm text-white/75 leading-relaxed max-h-0 opacity-0 group-hover:max-h-40 group-hover:opacity-100 transition-all duration-500 overflow-hidden">Impianti elettrici, idrico-sanitari, termici, di climatizzazione e fotovoltaici, integrati con le opere edili e le esigenze degli ambienti.</p>
+                    </div>
+                </article>
+                <article class="reveal reveal-d2 group relative rounded-[28px] overflow-hidden h-[440px] bg-brand-900">
+                    <img src="./img/foto/manutenzione.jpg" alt="Manutenzione e infrastrutture" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 group-hover:opacity-60 transition duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-900 via-brand-900/40 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white">
+                        <span class="text-xs font-mono text-accent">06</span>
+                        <h3 class="display text-2xl font-extrabold mt-1">Manutenzione<br>e infrastrutture</h3>
+                        <p class="mt-3 text-sm text-white/75 leading-relaxed max-h-0 opacity-0 group-hover:max-h-40 group-hover:opacity-100 transition-all duration-500 overflow-hidden">Conduzione e manutenzione di impianti tecnologici anche in contesti istituzionali, come l'Aeroporto Militare di Pratica di Mare.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Lavorazioni -->
+            <div class="mt-16 reveal">
+                <p class="text-xs uppercase tracking-[0.25em] text-slate-400 font-semibold mb-5">Lavorazioni eseguite</p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Strutture in cemento armato</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Opere murarie</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Tamponature e sistemi a secco</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Cappotti termici</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Isolamento termoacustico</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Impermeabilizzazioni</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Impianti elettrici</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Impianti idrico-sanitari</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Riscaldamento radiante</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Pompe di calore e climatizzazione</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Fotovoltaico con accumulo</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Domotica</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Finiture interne ed esterne</span>
+                    <span class="px-4 py-2 rounded-full bg-brand-50 text-brand text-sm font-medium">Sistemazioni esterne</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ METODO ============ -->
+    <section id="metodo" class="bg-brand text-white py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-[0.06] pointer-events-none" style="background-image: repeating-linear-gradient(90deg, #fff 0 1px, transparent 1px 120px);"></div>
+        <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-end mb-16">
+                <div class="lg:col-span-7 space-y-5 reveal">
+                    <span class="eyebrow text-white/70">Il metodo</span>
+                    <h2 class="display text-4xl sm:text-5xl font-light">Dalla valutazione<br><b>alla realizzazione.</b></h2>
+                </div>
+                <p class="lg:col-span-5 text-white/70 leading-relaxed reveal reveal-d1">Ogni progetto si sviluppa con un approccio orientato alla concretezza, alla pianificazione e al controllo delle diverse fasi operative. Un unico referente per il committente, dall'inizio alla fine.</p>
+            </div>
+
+            <ol class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <li class="reveal relative rounded-[28px] bg-white text-ink p-8 pt-10 shadow-2xl shadow-brand-900/30">
+                    <span class="absolute -top-6 left-8 text-6xl font-extrabold italic grad-text leading-none">01</span>
+                    <i data-lucide="search" class="w-7 h-7 text-brand mb-5"></i>
+                    <h3 class="font-extrabold italic uppercase text-brand text-lg">Valutazione</h3>
+                    <p class="mt-3 text-sm text-slate-600 leading-relaxed">Sopralluogo e analisi iniziale del progetto e delle esigenze della committenza.</p>
+                </li>
+                <li class="reveal reveal-d1 relative rounded-[28px] bg-white text-ink p-8 pt-10 shadow-2xl shadow-brand-900/30">
+                    <span class="absolute -top-6 left-8 text-6xl font-extrabold italic grad-text leading-none">02</span>
+                    <i data-lucide="calendar-range" class="w-7 h-7 text-brand mb-5"></i>
+                    <h3 class="font-extrabold italic uppercase text-brand text-lg">Pianificazione</h3>
+                    <p class="mt-3 text-sm text-slate-600 leading-relaxed">Fasi operative, risorse e tempistiche vengono pianificate e controllate lungo tutto il percorso.</p>
+                </li>
+                <li class="reveal reveal-d2 relative rounded-[28px] bg-white text-ink p-8 pt-10 shadow-2xl shadow-brand-900/30">
+                    <span class="absolute -top-6 left-8 text-6xl font-extrabold italic grad-text leading-none">03</span>
+                    <i data-lucide="users" class="w-7 h-7 text-brand mb-5"></i>
+                    <h3 class="font-extrabold italic uppercase text-brand text-lg">Coordinamento</h3>
+                    <p class="mt-3 text-sm text-slate-600 leading-relaxed">Maestranze, fornitori, risorse tecniche e processi di cantiere gestiti in modo coordinato: il cuore del nostro modello.</p>
+                </li>
+                <li class="reveal reveal-d3 relative rounded-[28px] bg-white text-ink p-8 pt-10 shadow-2xl shadow-brand-900/30">
+                    <span class="absolute -top-6 left-8 text-6xl font-extrabold italic grad-text leading-none">04</span>
+                    <i data-lucide="key-round" class="w-7 h-7 text-brand mb-5"></i>
+                    <h3 class="font-extrabold italic uppercase text-brand text-lg">Realizzazione</h3>
+                    <p class="mt-3 text-sm text-slate-600 leading-relaxed">Qualità esecutiva, rispetto delle tempistiche e attenzione al cliente fino alla consegna dell'opera.</p>
+                </li>
+            </ol>
+
+            <div class="mt-16 grid md:grid-cols-3 gap-5 items-stretch reveal">
+                <div class="md:col-span-1 rounded-[28px] border border-white/15 p-8 flex flex-col justify-center">
+                    <p class="display text-2xl font-light">Due sedi,<br><b>una struttura flessibile.</b></p>
+                </div>
+                <div class="rounded-[28px] bg-white/10 p-8 flex items-start gap-4">
+                    <i data-lucide="building-2" class="w-8 h-8 text-accent shrink-0"></i>
+                    <div><p class="text-xl font-bold italic">Cardito (NA)</p><p class="text-[11px] uppercase tracking-[0.25em] text-white/50 mt-1">Sede principale</p><p class="text-sm text-white/70 mt-3">Via Pietro Donadio, 125</p></div>
+                </div>
+                <div class="rounded-[28px] bg-white/10 p-8 flex items-start gap-4">
+                    <i data-lucide="landmark" class="w-8 h-8 text-accent shrink-0"></i>
+                    <div><p class="text-xl font-bold italic">Roma</p><p class="text-[11px] uppercase tracking-[0.25em] text-white/50 mt-1">Unità locale</p><p class="text-sm text-white/70 mt-3">Operatività su Lazio e Centro Italia</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TECNOLOGIE ============ -->
+    <section id="tecnologie" class="bg-paper py-24 lg:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-14 items-center">
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4 reveal order-2 lg:order-1">
+                <img src="./img/foto/struttura-isolamento.jpg" alt="Isolamento in lana di roccia" class="rounded-3xl h-64 w-full object-cover" loading="lazy">
+                <img src="./img/foto/glassroc-oblo.jpg" alt="Lastre Glassroc" class="rounded-3xl h-64 w-full object-cover mt-10" loading="lazy">
+                <img src="./img/foto/struttura-acciaio.jpg" alt="Struttura in acciaio" class="rounded-3xl h-64 w-full object-cover" loading="lazy">
+                <img src="./img/foto/controsoffitti.jpg" alt="Controsoffitti e sistemi a secco" class="rounded-3xl h-64 w-full object-cover mt-10" loading="lazy">
+            </div>
+            <div class="lg:col-span-7 lg:pl-8 order-1 lg:order-2">
+                <div class="space-y-5 reveal">
+                    <span class="eyebrow text-accent">06 · Competenze e tecnologie</span>
+                    <h2 class="display text-4xl sm:text-5xl text-brand font-light">La qualità si costruisce<br><b>anche dove non si vede.</b></h2>
+                    <p class="text-slate-600 leading-relaxed">Le prestazioni di un edificio dipendono dalle scelte tecniche che precedono il risultato finale. Per questo integriamo materiali, sistemi costruttivi e soluzioni impiantistiche in funzione delle esigenze di ogni progetto.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-x-8 gap-y-8 mt-10">
+                    <div class="reveal flex gap-4"><div class="w-11 h-11 rounded-xl bg-brand text-white grid place-items-center shrink-0"><i data-lucide="layers" class="w-5 h-5"></i></div><div><h3 class="font-bold italic uppercase text-brand text-sm tracking-wide">Sistemi costruttivi e isolamento</h3><p class="text-sm text-slate-600 mt-2 leading-relaxed">Sistemi a secco, lastre Gyproc e Glassroc, lana di roccia Isover e pannelli PIR per il comfort termico e acustico.</p></div></div>
+                    <div class="reveal reveal-d1 flex gap-4"><div class="w-11 h-11 rounded-xl bg-brand text-white grid place-items-center shrink-0"><i data-lucide="thermometer-sun" class="w-5 h-5"></i></div><div><h3 class="font-bold italic uppercase text-brand text-sm tracking-wide">Impianti e comfort</h3><p class="text-sm text-slate-600 mt-2 leading-relaxed">Radiante a pavimento, pompe di calore, climatizzazione e sistemi per il ricambio dell'aria.</p></div></div>
+                    <div class="reveal flex gap-4"><div class="w-11 h-11 rounded-xl bg-brand text-white grid place-items-center shrink-0"><i data-lucide="sun" class="w-5 h-5"></i></div><div><h3 class="font-bold italic uppercase text-brand text-sm tracking-wide">Energia e gestione intelligente</h3><p class="text-sm text-slate-600 mt-2 leading-relaxed">Fotovoltaico, sistemi di accumulo e domotica per produrre e gestire l'energia degli ambienti.</p></div></div>
+                    <div class="reveal reveal-d1 flex gap-4"><div class="w-11 h-11 rounded-xl bg-brand text-white grid place-items-center shrink-0"><i data-lucide="shield" class="w-5 h-5"></i></div><div><h3 class="font-bold italic uppercase text-brand text-sm tracking-wide">Protezione e finiture</h3><p class="text-sm text-slate-600 mt-2 leading-relaxed">Impermeabilizzazioni, gestione dell'umidità, finiture interne ed esterne durevoli e curate.</p></div></div>
+                </div>
+                <div class="mt-12 pt-8 border-t border-slate-300/60 reveal">
+                    <p class="text-[11px] uppercase tracking-[0.25em] text-slate-400 font-semibold mb-4">Materiali e sistemi che utilizziamo</p>
+                    <div class="flex flex-wrap gap-x-8 gap-y-3 text-xl font-extrabold italic text-slate-400">
+                        <span class="hover:text-brand transition">Gyproc</span><span class="hover:text-brand transition">Glassroc</span><span class="hover:text-brand transition">Isover</span><span class="hover:text-brand transition">PIR</span><span class="hover:text-brand transition">BTicino</span><span class="hover:text-brand transition">Sikkens</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SOSTENIBILITÀ ============ -->
+    <section id="sostenibilita" class="bg-brand-900 text-white py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute left-0 bottom-0 stripes opacity-90 pl-8" aria-hidden="true">
+            <span style="--i:0;height:60px"></span><span style="--i:1;height:90px"></span><span style="--i:2;height:120px"></span><span style="--i:3;height:150px"></span><span style="--i:4;height:180px"></span><span style="--i:5;height:210px"></span><span style="--i:6;height:240px"></span>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-14">
+            <div class="lg:col-span-5 space-y-6 reveal">
+                <span class="eyebrow text-white/70">07 · Sostenibilità ed efficienza</span>
+                <h2 class="display text-4xl sm:text-5xl font-light">Costruire meglio<br><b>per vivere meglio.</b></h2>
+                <p class="text-white/70 leading-relaxed">L'efficienza energetica è parte integrante del nostro approccio costruttivo. Materiali isolanti e tecnologie per la produzione e la gestione dell'energia migliorano le prestazioni degli edifici e il comfort di chi li vive.</p>
+                <p class="text-white/70 leading-relaxed">Nei progetti più recenti abbiamo introdotto <strong class="text-white">soluzioni senza gas</strong>, con pompe di calore e alimentazione interamente elettrica.</p>
+                <div class="inline-flex items-center gap-5 bg-white text-brand rounded-3xl p-6 mt-4">
+                    <span class="text-6xl font-extrabold italic grad-text leading-none">A4</span>
+                    <span class="text-xs leading-relaxed text-slate-600 max-w-[220px]"><strong class="block text-brand uppercase tracking-wider mb-1">Classe energetica indicata</strong>Complessi di Via Stanzione e Via Fiume (Frattamaggiore) e progetto di Via Puccini (Caivano).</span>
+                </div>
+            </div>
+            <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4 content-start">
+                <div class="reveal rounded-3xl bg-white/5 border border-white/10 p-6 flex gap-4"><i data-lucide="layers-3" class="w-7 h-7 text-accent shrink-0"></i><div><h3 class="font-bold italic uppercase text-sm tracking-wide">Isolamento termoacustico</h3><p class="text-sm text-white/60 mt-1">Lana di roccia e pannelli isolanti per un involucro performante.</p></div></div>
+                <div class="reveal reveal-d1 rounded-3xl bg-white/5 border border-white/10 p-6 flex gap-4"><i data-lucide="fan" class="w-7 h-7 text-accent shrink-0"></i><div><h3 class="font-bold italic uppercase text-sm tracking-wide">Pompe di calore</h3><p class="text-sm text-white/60 mt-1">Riscaldamento e raffrescamento affidati a sistemi elettrici.</p></div></div>
+                <div class="reveal rounded-3xl bg-white/5 border border-white/10 p-6 flex gap-4"><i data-lucide="sun" class="w-7 h-7 text-accent shrink-0"></i><div><h3 class="font-bold italic uppercase text-sm tracking-wide">Fotovoltaico</h3><p class="text-sm text-white/60 mt-1">Produzione di energia integrata negli edifici.</p></div></div>
+                <div class="reveal reveal-d1 rounded-3xl bg-white/5 border border-white/10 p-6 flex gap-4"><i data-lucide="battery-charging" class="w-7 h-7 text-accent shrink-0"></i><div><h3 class="font-bold italic uppercase text-sm tracking-wide">Sistemi di accumulo</h3><p class="text-sm text-white/60 mt-1">Batterie per gestire l'energia prodotta dall'impianto.</p></div></div>
+                <div class="reveal rounded-3xl bg-white/5 border border-white/10 p-6 flex gap-4"><i data-lucide="plug-zap" class="w-7 h-7 text-accent shrink-0"></i><div><h3 class="font-bold italic uppercase text-sm tracking-wide">Soluzioni senza gas</h3><p class="text-sm text-white/60 mt-1">Alimentazione elettrica e piani cottura a induzione.</p></div></div>
+                <div class="reveal reveal-d1 rounded-3xl bg-white/5 border border-white/10 p-6 flex gap-4"><i data-lucide="cpu" class="w-7 h-7 text-accent shrink-0"></i><div><h3 class="font-bold italic uppercase text-sm tracking-wide">Domotica</h3><p class="text-sm text-white/60 mt-1">Gestione intelligente delle funzioni degli ambienti.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROGETTI ============ -->
+    <section id="progetti" class="bg-paper py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-8 items-end mb-12 reveal">
+                <div class="space-y-5">
+                    <span class="eyebrow text-accent">08 · I nostri progetti</span>
+                    <h2 class="display text-4xl sm:text-5xl text-brand font-light">L'esperienza<br><b>prende forma.</b></h2>
+                </div>
+                <p class="text-slate-600 leading-relaxed lg:pl-10">Interventi diversi per dimensioni, destinazione d'uso e complessità, accomunati dalla ricerca della qualità costruttiva. Clicca su un progetto per scoprire lavorazioni, dotazioni e fotografie.</p>
+            </div>
+
+            <div class="flex flex-wrap gap-2 mb-10 reveal" id="project-filters">
+                <button class="filter-btn active px-5 py-2.5 rounded-full border border-slate-300 text-sm font-medium text-slate-600 hover:border-brand transition cursor-pointer" data-filter="all">Tutti</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full border border-slate-300 text-sm font-medium text-slate-600 hover:border-brand transition cursor-pointer" data-filter="residenziale">Residenziale</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full border border-slate-300 text-sm font-medium text-slate-600 hover:border-brand transition cursor-pointer" data-filter="wellness">Wellness</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full border border-slate-300 text-sm font-medium text-slate-600 hover:border-brand transition cursor-pointer" data-filter="commerciale">Commerciale</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full border border-slate-300 text-sm font-medium text-slate-600 hover:border-brand transition cursor-pointer" data-filter="istituzionale">Istituzionale</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full border border-slate-300 text-sm font-medium text-slate-600 hover:border-brand transition cursor-pointer" data-filter="incorso">Lavori in corso</button>
+            </div>
+
+            <div id="project-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+            <!-- Galleria dettagli residenziali -->
+            <div class="mt-28">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10 reveal">
+                    <div class="space-y-4">
+                        <span class="eyebrow text-accent">Dietro ogni finitura</span>
+                        <h3 class="display text-3xl sm:text-4xl text-brand font-light">Interni e dettagli <b>residenziali.</b></h3>
+                    </div>
+                    <p class="text-slate-500 max-w-md text-sm leading-relaxed">Facciate, bagni, cucine e spazi comuni: una selezione di finiture realizzate nei nostri complessi residenziali.</p>
+                </div>
+                <div id="details-gallery" class="columns-2 md:columns-3 lg:columns-4 gap-4 [&>*]:mb-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ DOVE OPERIAMO ============ -->
+    <section id="dove" class="bg-white py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-4 space-y-6 reveal">
+                <span class="eyebrow text-accent">Dove operiamo</span>
+                <h2 class="display text-4xl text-brand font-light">Dalla Campania<br><b>al Lazio.</b></h2>
+                <p class="text-slate-600 leading-relaxed">Le nostre commesse tra la provincia di Napoli, l'isola d'Ischia e l'area di Roma.</p>
+                <ul id="places-list" class="space-y-2 text-sm"></ul>
+            </div>
+            <div class="lg:col-span-8 reveal reveal-d1">
+                <div id="map" class="h-[460px] lg:h-[560px] rounded-[28px] overflow-hidden shadow-xl border border-slate-200 bg-paper"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CERTIFICAZIONI ============ -->
+    <section id="certificazioni" class="bg-paper py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-5 mb-16 reveal">
+                <span class="eyebrow text-accent">09 · Qualità, sicurezza e certificazioni</span>
+                <h2 class="display text-4xl sm:text-5xl text-brand font-light">L'affidabilità ha<br><b>fondamenta concrete.</b></h2>
+                <p class="text-slate-600">Le qualificazioni e le certificazioni aziendali valorizzano le nostre competenze operative e l'impegno nella gestione della qualità e della sicurezza.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-6">
+                <div class="reveal bg-white rounded-[28px] p-8 lg:p-10 shadow-sm">
+                    <p class="text-[11px] uppercase tracking-[0.25em] text-accent font-semibold mb-6">Attestazioni SOA</p>
+                    <ul class="divide-y divide-slate-100">
+                        <li class="flex items-center gap-5 py-4"><span class="w-20 text-2xl font-extrabold italic text-brand">OG1</span><span class="flex-1 text-sm text-slate-600">Edifici civili e industriali</span><span class="text-[10px] uppercase tracking-wider bg-brand text-white rounded-full px-3 py-1.5 font-semibold">Classifica IV</span></li>
+                        <li class="flex items-center gap-5 py-4"><span class="w-20 text-2xl font-extrabold italic text-brand">OG11</span><span class="flex-1 text-sm text-slate-600">Impianti tecnologici</span><span class="text-[10px] uppercase tracking-wider bg-brand text-white rounded-full px-3 py-1.5 font-semibold">Classifica II</span></li>
+                        <li class="flex items-center gap-5 py-4"><span class="w-20 text-2xl font-extrabold italic text-brand">OG9</span><span class="flex-1 text-sm text-slate-600">Impianti per la produzione di energia elettrica</span><span class="text-[10px] uppercase tracking-wider bg-brand text-white rounded-full px-3 py-1.5 font-semibold">Classifica I</span></li>
+                        <li class="flex items-center gap-5 py-4"><span class="w-20 text-2xl font-extrabold italic text-brand">OS23</span><span class="flex-1 text-sm text-slate-600">Demolizione di opere</span><span class="text-[10px] uppercase tracking-wider bg-brand text-white rounded-full px-3 py-1.5 font-semibold">Classifica I</span></li>
+                    </ul>
+                </div>
+                <div class="reveal reveal-d1 bg-white rounded-[28px] p-8 lg:p-10 shadow-sm">
+                    <p class="text-[11px] uppercase tracking-[0.25em] text-accent font-semibold mb-6">Certificazioni e abilitazioni</p>
+                    <ul class="grid sm:grid-cols-2 gap-4">
+                        <li class="rounded-2xl border border-slate-100 p-5"><i data-lucide="award" class="w-6 h-6 text-accent mb-3"></i><p class="font-bold text-brand">UNI EN ISO 9001</p><p class="text-xs text-slate-500 mt-1">Sistema di gestione della qualità</p></li>
+                        <li class="rounded-2xl border border-slate-100 p-5"><i data-lucide="hard-hat" class="w-6 h-6 text-accent mb-3"></i><p class="font-bold text-brand">ISO 45001</p><p class="text-xs text-slate-500 mt-1">Gestione della salute e sicurezza sul lavoro</p></li>
+                        <li class="rounded-2xl border border-slate-100 p-5"><i data-lucide="recycle" class="w-6 h-6 text-accent mb-3"></i><p class="font-bold text-brand">Albo Gestori Ambientali</p><p class="text-xs text-slate-500 mt-1">Iscrizione all'Albo Nazionale</p></li>
+                        <li class="rounded-2xl border border-slate-100 p-5"><i data-lucide="plug" class="w-6 h-6 text-accent mb-3"></i><p class="font-bold text-brand">D.M. 37/2008</p><p class="text-xs text-slate-500 mt-1">Abilitazioni impiantistiche</p></li>
+                        <li class="rounded-2xl border border-slate-100 p-5 sm:col-span-2"><i data-lucide="file-check-2" class="w-6 h-6 text-accent mb-3"></i><p class="font-bold text-brand">White List</p><p class="text-xs text-slate-500 mt-1">Iscrizione presso la Prefettura di Napoli</p></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-6 reveal">
+                <div class="bg-white rounded-3xl h-44 p-6 flex items-center justify-center group"><img src="./img/certificazioni/argenta_soa.png" alt="Attestazione SOA - Argenta SOA" class="max-h-full max-w-full object-contain grayscale group-hover:grayscale-0 transition duration-300" loading="lazy"></div>
+                <div class="bg-white rounded-3xl h-44 p-6 flex items-center justify-center group"><img src="./img/certificazioni/iso_9001.png" alt="Certificazione ISO 9001" class="max-h-full max-w-full object-contain grayscale group-hover:grayscale-0 transition duration-300" loading="lazy"></div>
+                <div class="bg-white rounded-3xl h-44 p-6 flex items-center justify-center group"><img src="./img/certificazioni/cert_ind.png" alt="Certificazione ISO 45001 - Cert Ind" class="max-h-full max-w-full object-contain grayscale group-hover:grayscale-0 transition duration-300" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="relative bg-brand overflow-hidden">
+        <img src="./img/foto/operaio-finestra.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-20" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-r from-brand via-brand/90 to-brand/40"></div>
+        <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-24 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-10 text-white reveal">
+            <h2 class="display text-4xl sm:text-5xl font-light max-w-2xl">Costruire oggi,<br><b>creare valore nel tempo.</b></h2>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#contatti" class="grad-bg text-white font-semibold px-8 py-4 rounded-full shadow-xl shadow-accent/30 text-center hover:brightness-110 transition">Parlaci del tuo progetto</a>
+                <a href="tel:+393392656751" class="border border-white/40 text-white font-medium px-8 py-4 rounded-full hover:bg-white hover:text-brand transition flex items-center justify-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i> 339 2656751</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTATTI ============ -->
+    <section id="contatti" class="bg-brand-900 text-white py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-16">
+            <div class="space-y-10 reveal">
+                <div class="space-y-5">
+                    <span class="eyebrow text-white/70">Contatti</span>
+                    <h2 class="display text-4xl sm:text-5xl font-light">Siamo a tua<br><b>disposizione.</b></h2>
+                    <p class="text-white/65 leading-relaxed max-w-lg">Contatta i nostri uffici per richiedere un sopralluogo, un preventivo, capitolati o consulenze tecniche specifiche.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4 text-sm">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Via+Pietro+Donadio+125+80024+Cardito+NA" target="_blank" rel="noopener" class="group p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-accent/60 transition flex gap-4">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                        <div><p class="text-[11px] uppercase tracking-[0.2em] text-white/45 mb-1">Sede principale</p><p>Via Pietro Donadio, 125<br>80024 Cardito (NA)</p><p class="text-xs text-accent mt-2 group-hover:underline">Apri in Google Maps →</p></div>
+                    </a>
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10 flex gap-4">
+                        <i data-lucide="landmark" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                        <div><p class="text-[11px] uppercase tracking-[0.2em] text-white/45 mb-1">Unità locale</p><p>Roma</p></div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10 flex gap-4">
+                        <i data-lucide="phone" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                        <div><p class="text-[11px] uppercase tracking-[0.2em] text-white/45 mb-1">Telefono</p><a href="tel:+393392656751" class="block hover:text-accent">339 2656751</a><a href="tel:+393663509954" class="block hover:text-accent">366 3509954</a></div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10 flex gap-4 sm:col-span-2">
+                        <i data-lucide="mail" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                        <div class="min-w-0"><p class="text-[11px] uppercase tracking-[0.2em] text-white/45 mb-1">Email &amp; PEC</p><a href="mailto:gruppoiazzettaarem@libero.it" class="block hover:text-accent text-[13px] break-words">gruppoiazzettaarem@libero.it</a><a href="mailto:aremcostruzioni@pec.it" class="block text-white/60 hover:text-accent break-all">aremcostruzioni@pec.it</a></div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-3">
+                    <a href="https://www.instagram.com/aremcostruzioni_iazzetta/" target="_blank" rel="noopener" class="flex items-center gap-3 px-5 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white hover:text-brand transition text-sm">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                        @aremcostruzioni_iazzetta
+                    </a>
+                    <a href="https://www.tiktok.com/@arem_iazzettacostruzioni" target="_blank" rel="noopener" class="flex items-center gap-3 px-5 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white hover:text-brand transition text-sm">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+                        @arem_iazzettacostruzioni
+                    </a>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="reveal reveal-d1 relative bg-white text-ink rounded-[28px] p-8 lg:p-10 shadow-2xl h-fit">
+                <h3 class="display text-2xl text-brand font-light mb-1">Richiedi un <b>preventivo</b></h3>
+                <p class="text-sm text-slate-500 mb-7">Ti ricontatteremo entro 24/48 ore lavorative.</p>
+                <form id="contact-form" class="space-y-5">
+                    <!-- Access Key Web3Forms: sostituire con la chiave reale -->
+                    <input type="hidden" name="access_key" value="IL_TUO_ACCESS_TOKEN_QUI">
+                    <input type="hidden" name="subject" value="Nuova richiesta dal sito AREM Costruzioni">
+                    <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
+
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="space-y-2">
+                            <label for="f-name" class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Nome e cognome</label>
+                            <input id="f-name" type="text" name="name" required class="w-full bg-paper border border-transparent rounded-xl px-4 py-3 focus:outline-none focus:border-brand focus:bg-white text-sm transition">
                         </div>
-                    </li>
-                    <li class="group flex items-start gap-3 bg-slate-950/50 p-4 rounded-xl border border-slate-800/50 hover:border-blue-500/50 hover:-translate-y-0.5 hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.2)] transition-all duration-300">
-                        <div class="mt-1 w-2 h-2 rounded-full bg-blue-500 shrink-0 group-hover:scale-150 transition-transform duration-300"></div>
-                        <div>
-                            <strong class="text-white text-sm tracking-wide">ABBATTIMENTO E RICOSTRUZIONE</strong>
-                            <p class="font-light text-xs text-slate-400 mt-1">Di civili abitazioni e complessi industriali.</p>
+                        <div class="space-y-2">
+                            <label for="f-contact" class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Email o telefono</label>
+                            <input id="f-contact" type="text" name="contact" required class="w-full bg-paper border border-transparent rounded-xl px-4 py-3 focus:outline-none focus:border-brand focus:bg-white text-sm transition">
                         </div>
-                    </li>
-                    <li class="group flex items-center gap-3 bg-slate-950/50 p-4 rounded-xl border border-slate-800/50 hover:border-blue-500/50 hover:-translate-y-0.5 hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.2)] transition-all duration-300">
-                        <div class="w-2 h-2 rounded-full bg-blue-500 shrink-0 group-hover:scale-150 transition-transform duration-300"></div>
-                        <strong class="text-white text-sm tracking-wide">IMPIANTI IDRAULICI</strong>
-                    </li>
-                    <li class="group flex items-center gap-3 bg-slate-950/50 p-4 rounded-xl border border-slate-800/50 hover:border-blue-500/50 hover:-translate-y-0.5 hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.2)] transition-all duration-300">
-                        <div class="w-2 h-2 rounded-full bg-blue-500 shrink-0 group-hover:scale-150 transition-transform duration-300"></div>
-                        <strong class="text-white text-sm tracking-wide">IMPIANTI ELETTRICI</strong>
-                    </li>
-                    <li class="group flex items-center gap-3 bg-slate-950/50 p-4 rounded-xl border border-slate-800/50 hover:border-blue-500/50 hover:-translate-y-0.5 hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.2)] transition-all duration-300">
-                        <div class="w-2 h-2 rounded-full bg-blue-500 shrink-0 group-hover:scale-150 transition-transform duration-300"></div>
-                        <strong class="text-white text-sm tracking-wide">CAPPOTTI TERMICI</strong>
-                    </li>
-                    <li class="group flex items-center gap-3 bg-slate-950/50 p-4 rounded-xl border border-slate-800/50 hover:border-blue-500/50 hover:-translate-y-0.5 hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.2)] transition-all duration-300">
-                        <div class="w-2 h-2 rounded-full bg-blue-500 shrink-0 group-hover:scale-150 transition-transform duration-300"></div>
-                        <strong class="text-white text-sm tracking-wide">OPERE MURARIE</strong>
-                    </li>
-                    <li class="group flex items-center gap-3 bg-slate-950/50 p-4 rounded-xl border border-slate-800/50 md:col-span-2 lg:col-span-1 hover:border-blue-500/50 hover:-translate-y-0.5 hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.2)] transition-all duration-300">
-                        <div class="w-2 h-2 rounded-full bg-blue-500 shrink-0 group-hover:scale-150 transition-transform duration-300"></div>
-                        <strong class="text-white text-sm tracking-wide">TAMPONATURE A SECCO</strong>
-                    </li>
+                    </div>
+                    <div class="space-y-2">
+                        <label for="f-type" class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Tipo di intervento</label>
+                        <select id="f-type" name="intervento" class="w-full bg-paper border border-transparent rounded-xl px-4 py-3 focus:outline-none focus:border-brand focus:bg-white text-sm transition">
+                            <option>Nuova costruzione residenziale</option>
+                            <option>Edilizia commerciale / industriale</option>
+                            <option>Ristrutturazione e riqualificazione</option>
+                            <option>Demolizione e ricostruzione</option>
+                            <option>Impianti tecnologici</option>
+                            <option>Manutenzione</option>
+                            <option>Altro</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label for="f-msg" class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Messaggio</label>
+                        <textarea id="f-msg" rows="4" name="message" required class="w-full bg-paper border border-transparent rounded-xl px-4 py-3 focus:outline-none focus:border-brand focus:bg-white text-sm transition resize-none" placeholder="Descrivi brevemente l'intervento, la località e le tempistiche..."></textarea>
+                    </div>
+                    <label class="flex items-start gap-3 text-xs text-slate-500 leading-relaxed cursor-pointer">
+                        <input type="checkbox" required class="mt-0.5 accent-brand w-4 h-4 shrink-0">
+                        Acconsento al trattamento dei dati personali per essere ricontattato, ai sensi del Regolamento UE 2016/679 (GDPR).
+                    </label>
+                    <button type="submit" id="submit-btn" class="w-full grad-bg text-white font-semibold py-4 rounded-full shadow-lg shadow-accent/25 hover:brightness-110 transition cursor-pointer flex items-center justify-center gap-2">
+                        Invia richiesta <i data-lucide="send" class="w-4 h-4"></i>
+                    </button>
+                </form>
+
+                <div id="success-msg" class="hidden absolute inset-0 bg-white rounded-[28px] flex-col items-center justify-center text-center p-8 gap-4">
+                    <div class="w-16 h-16 bg-emerald-50 text-emerald-500 rounded-full flex items-center justify-center"><i data-lucide="check" class="w-9 h-9"></i></div>
+                    <h3 class="text-xl font-bold text-brand">Richiesta ricevuta!</h3>
+                    <p class="text-slate-500 text-sm">Grazie, ti risponderemo il prima possibile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-[#0E1330] text-white/55 text-sm">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
+            <div class="md:col-span-2 space-y-5">
+                <img src="./img/logo-white.png" alt="Gruppo Iazzetta - AREM Costruzioni" class="h-14 w-auto">
+                <p class="max-w-sm leading-relaxed">Costruire il presente, dare forma al futuro. Edilizia civile, industriale e commerciale, ristrutturazioni e impianti tecnologici in Campania e Lazio.</p>
+            </div>
+            <div>
+                <p class="text-white font-semibold mb-4 uppercase text-xs tracking-[0.2em]">Navigazione</p>
+                <ul class="space-y-2">
+                    <li><a href="#chi-siamo" class="hover:text-white">Chi siamo</a></li>
+                    <li><a href="#servizi" class="hover:text-white">Servizi</a></li>
+                    <li><a href="#progetti" class="hover:text-white">Progetti</a></li>
+                    <li><a href="#certificazioni" class="hover:text-white">Certificazioni</a></li>
+                    <li><a href="#contatti" class="hover:text-white">Contatti</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="text-white font-semibold mb-4 uppercase text-xs tracking-[0.2em]">Dati aziendali</p>
+                <ul class="space-y-2">
+                    <li>AREM Costruzioni Immobiliare S.r.l.</li>
+                    <li>Via Pietro Donadio 125, 80024 Cardito (NA)</li>
+                    <li>P.IVA / C.F. 09346531214</li>
+                    <li>Codice ATECO 41.20.00</li>
                 </ul>
             </div>
         </div>
-    </section>
-
-    <!-- PORTFOLIO CON SLIDER / LIGHTBOX -->
-    <section id="portfolio" class="py-24 bg-slate-950/40 border-y border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-reveal opacity-0 translate-y-10 transition-all duration-1000 ease-out">
-            <div class="mb-12 space-y-3">
-                <h2 class="text-xs font-bold text-blue-500 uppercase tracking-widest">Galleria</h2>
-                <p class="text-3xl sm:text-4xl font-bold text-white tracking-tight">I Nostri Lavori</p>
-                <p class="text-slate-400 text-sm font-light">Clicca su un progetto per aprire la galleria fotografica dedicata.</p>
-            </div>
-
-            <!-- Griglia dei progetti -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Progetto 1 -->
-                <div class="bg-slate-950 rounded-2xl overflow-hidden border border-slate-800 hover:border-slate-700 transition-all cursor-pointer group" onclick="openSlider(0)">
-                    <div class="relative overflow-hidden aspect-video">
-                        <img src="./img/galleria/1/1.jpg" alt="Struttura Commerciale" class="object-cover w-full h-full group-hover:scale-102 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                            <span class="bg-blue-700 text-white px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 shadow-lg"><i data-lucide="eye" class="w-4 h-4"></i> Vedi Galleria</span>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-lg font-bold text-white mb-2">Roslau Beauty SPA</h4>
-                        <p class="text-slate-400 text-xs font-light">Progettazione e realizzazione di areas wellness esclusive, percorsi idrotermici e finiture di pregio per il massimo relax.</p>
-                    </div>
-                </div>
-                
-                <!-- Progetto 2 -->
-                <div class="bg-slate-950 rounded-2xl overflow-hidden border border-slate-800 hover:border-slate-700 transition-all cursor-pointer group" onclick="openSlider(1)">
-                    <div class="relative overflow-hidden aspect-video">
-                        <img src="./img/galleria/2/1.jpg" alt="Cantiere Residenziale Alfa" class="object-cover w-full h-full group-hover:scale-102 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                            <span class="bg-blue-700 text-white px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 shadow-lg"><i data-lucide="eye" class="w-4 h-4"></i> Vedi Galleria</span>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-lg font-bold text-white mb-2">Complesso Residenziale "DA INSERIRE INDIRIZZO"</h4>
-                        <p class="text-slate-400 text-xs font-light">Edifici ad alta sostenibilità con finiture di pregio.</p>
-                    </div>
-                </div>    
+        <div class="border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-5 lg:px-8 py-6 flex flex-col sm:flex-row justify-between gap-2 text-xs">
+                <p>&copy; <span id="year">2026</span> AREM Costruzioni Immobiliare S.r.l. · Gruppo Iazzetta. Tutti i diritti riservati.</p>
+                <p>PEC: aremcostruzioni@pec.it</p>
             </div>
         </div>
-    </section>
+    </footer>
 
-    <!-- MODAL SLIDER -->
-    <div id="slider-modal" class="hidden fixed inset-0 z-50 bg-slate-950/95 backdrop-blur-sm flex items-center justify-center p-4">
-        <button onclick="closeSlider()" class="absolute top-6 right-6 text-slate-400 hover:text-white transition-colors cursor-pointer bg-slate-900 p-2 rounded-full border border-slate-800">
-            <i data-lucide="x" class="w-6 h-6"></i>
-        </button>
+    <!-- WhatsApp flottante -->
+    <a href="https://wa.me/393663509954?text=Buongiorno%2C%20vorrei%20informazioni%20per%20un%20intervento." target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp"
+       class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl shadow-black/25 hover:scale-110 transition">
+        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.44 9.44 0 0 1-4.8-1.32l-.35-.2-3.57.93.96-3.48-.23-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.9.99 6.68 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.77.7.67 5.8.67 12.06c0 2 .52 3.96 1.52 5.68L.57 23.7l6.1-1.6a11.33 11.33 0 0 0 5.37 1.37h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.03-1.18-5.89-3.33-8.03z"/></svg>
+    </a>
 
-        <div class="relative w-full max-w-4xl flex flex-col items-center">
-            <div class="w-full aspect-video rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 flex items-center justify-center">
-                <img id="slider-img" src="./img/galleria/1/1.jpg" alt="Dettaglio Progetto" class="max-w-full max-h-full object-contain">
-            </div>
-
-            <button onclick="prevImage()" class="absolute left-4 top-1/2 -translate-y-1/2 bg-slate-900/80 hover:bg-blue-700 border border-slate-800 p-3 rounded-full text-white transition-all cursor-pointer">
-                <i data-lucide="chevron-left" class="w-6 h-6"></i>
-            </button>
-            <button onclick="nextImage()" class="absolute right-4 top-1/2 -translate-y-1/2 bg-slate-900/80 hover:bg-blue-700 border border-slate-800 p-3 rounded-full text-white transition-all cursor-pointer">
-                <i data-lucide="chevron-right" class="w-6 h-6"></i>
-            </button>
-
-            <p id="slider-counter" class="text-xs text-slate-500 mt-4 tracking-widest uppercase font-mono"></p>
+    <!-- ============ MODALE PROGETTO ============ -->
+    <div id="project-modal" class="hidden fixed inset-0 z-[60] bg-brand-900/80 backdrop-blur-sm overflow-y-auto" role="dialog" aria-modal="true">
+        <div class="min-h-full flex items-center justify-center p-4 sm:p-8">
+            <div class="relative bg-white rounded-[28px] max-w-4xl w-full overflow-hidden shadow-2xl" id="project-modal-body"></div>
         </div>
     </div>
 
-    <!-- CONTATTI & DATI AZIENDALI -->
-    <section id="contatti" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 scroll-reveal opacity-0 translate-y-10 transition-all duration-1000 ease-out">
-            <div class="space-y-8">
-                <div class="space-y-4">
-                    <h2 class="text-xs font-bold text-blue-500 uppercase tracking-widest">Contatti & Info Legali</h2>
-                    <p class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Siamo a tua Disposizione</p>
-                    <p class="text-slate-400 font-light leading-relaxed">
-                        Mettiti in contatto con i nostri uffici per richiedere preventivi, capitolati o consulenze tecniche specifiche.
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-                    <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex items-start gap-3">
-                        <i data-lucide="map-pin" class="text-blue-500 shrink-0 w-4 h-4 mt-0.5"></i>
-                        <div><p class="text-slate-500 font-medium mb-0.5">Sede Legale</p><p class="text-white">Via Pietro Donadio 125,<br>80024 Cardito (NA)</p></div>
-                    </div>
-                    <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex items-start gap-3">
-                        <i data-lucide="file-text" class="text-blue-500 shrink-0 w-4 h-4 mt-0.5"></i>
-                        <div><p class="text-slate-500 font-medium mb-0.5">P.IVA / Cod. Fiscale</p><p class="text-white font-mono">09346531214</p></div>
-                    </div>
-                    <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex items-start gap-3">
-                        <i data-lucide="phone" class="text-blue-500 shrink-0 w-4 h-4 mt-0.5"></i>
-                        <div><p class="text-slate-500 font-medium mb-0.5">Telefoni</p><p class="text-white">366 3509954<br>339 2656751</p></div>
-                    </div>
-                    <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex items-start gap-3">
-                        <i data-lucide="shield-check" class="text-blue-500 shrink-0 w-4 h-4 mt-0.5"></i>
-                        <div><p class="text-slate-500 font-medium mb-0.5">Codice ATECO</p><p class="text-white font-mono">41.20.00</p></div>
-                    </div>
-                    <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex items-start gap-3 sm:col-span-2">
-                        <i data-lucide="mail" class="text-blue-500 shrink-0 w-4 h-4 mt-0.5"></i>
-                        <div class="space-y-1">
-                            <p class="text-slate-500 font-medium">Email & PEC</p>
-                            <p class="text-white">gruppoiazzettaarem@libero.it</p>
-                            <p class="text-blue-400 font-mono text-[11px]">aremcostruzioni@pec.it</p>
-                        </div>
-                    </div>
-                </div>
+    <!-- ============ LIGHTBOX ============ -->
+    <div id="lightbox" class="hidden fixed inset-0 z-[70] bg-[#0B0F26]/97 flex-col" role="dialog" aria-modal="true">
+        <div class="flex items-center justify-between px-5 py-4 text-white/80">
+            <p id="lb-caption" class="text-sm font-medium truncate pr-4"></p>
+            <div class="flex items-center gap-4">
+                <span id="lb-counter" class="text-xs font-mono tracking-widest"></span>
+                <button onclick="closeLightbox()" class="p-2 rounded-full bg-white/10 hover:bg-white/20 cursor-pointer" aria-label="Chiudi"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
-			
-			<!-- Form di Contatto Aggiornato -->
-			<div class="bg-slate-950 p-8 rounded-2xl border border-slate-800 relative h-fit">
-				<form id="contact-form" class="space-y-5">
-					
-					<!-- Il tuo Access Key fornito dal servizio (es. Web3Forms) -->
-					<input type="hidden" name="access_key" value="IL_TUO_ACCESS_TOKEN_QUI">
-					
-					<!-- Honeypot per evitare lo Spam (invisibile agli utenti umani) -->
-					<input type="checkbox" name="botcheck" class="hidden" style="display: none;">
-
-					<div class="space-y-2">
-						<label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Nome Richiedente</label>
-						<input type="text" name="name" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-blue-500 text-sm transition-colors">
-					</div>
-					<div class="space-y-2">
-						<label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Email o Telefono</label>
-						<input type="text" name="contact" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-blue-500 text-sm transition-colors">
-					</div>
-					<div class="space-y-2">
-						<label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Messaggio</label>
-						<textarea rows="4" name="message" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-blue-500 text-sm transition-colors resize-none" placeholder="Descrivi il tipo di intervento richiesto..."></textarea>
-					</div>
-					<button type="submit" id="submit-btn" class="w-full bg-blue-700 hover:bg-blue-600 text-white font-semibold py-4 rounded-xl transition-colors shadow-lg shadow-blue-700/10 cursor-pointer flex items-center justify-center gap-2">
-						Invia Messaggio
-					</button>
-				</form>
-				
-				<!-- Schermata di successo -->
-				<div id="success-msg" class="hidden absolute inset-0 bg-slate-950 rounded-2xl flex flex-col items-center justify-center text-center p-8 space-y-4">
-					<div class="w-16 h-16 bg-emerald-500/10 text-emerald-400 rounded-full flex items-center justify-center"><i data-lucide="check-circle-2" class="w-10 h-10"></i></div>
-					<h3 class="text-xl font-bold text-white">Richiesta Ricevuta!</h3>
-					<p class="text-slate-400 text-sm">Ti risponderemo il prima possibile.</p>
-				</div>
-			</div>
-			
         </div>
-    </section>
+        <div class="relative flex-1 flex items-center justify-center px-4 min-h-0" id="lb-stage">
+            <img id="lb-img" src="" alt="" class="max-w-full max-h-full object-contain rounded-lg select-none transition-opacity duration-300">
+            <button onclick="lbStep(-1)" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-accent text-white cursor-pointer transition" aria-label="Precedente"><i data-lucide="chevron-left" class="w-6 h-6"></i></button>
+            <button onclick="lbStep(1)" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-accent text-white cursor-pointer transition" aria-label="Successiva"><i data-lucide="chevron-right" class="w-6 h-6"></i></button>
+        </div>
+        <div class="thumbs flex gap-2 overflow-x-auto px-5 py-4 justify-start sm:justify-center" id="lb-thumbs"></div>
+    </div>
 
-    <!-- FOOTER LEGALE -->
-    <footer class="bg-slate-950 border-t border-slate-800 py-12 text-center text-xs text-slate-500 space-y-2">
-        <p class="font-semibold text-slate-400">AREM COSTRUZIONI IMMOBILIARE S.R.L.</p>
-        <p>Sede Legale: Via Pietro Donadio 125, 80024 Cardito (NA) | P.IVA: 09346531214</p>
-        <p>&copy; 2026 Gruppo Iazzetta. Tutti i diritti riservati.</p>
-    </footer>
-
-    <!-- INTERACTIVE JAVASCRIPT -->
+    <!-- ============ SCRIPT ============ -->
     <script>
-        lucide.createIcons();
+        /* ------------------------------------------------------------
+           DATI PROGETTI
+           Per aggiungere un progetto basta aggiungere un oggetto qui.
+           gallery: elenco di foto (versione "web" per lightbox, "thumb" per anteprime)
+        ------------------------------------------------------------ */
+        const range = (n) => Array.from({ length: n }, (_, i) => i + 1);
+        const galleryOf = (folder, n) => range(n).map(i => ({
+            full: `./img/galleria/${folder}/web/${i}.jpg`,
+            thumb: `./img/galleria/${folder}/thumb/${i}.jpg`
+        }));
 
-        // --- SCRIPT PER EMERGENZA CONTENUTI ALLO SCROLL (Intersection Observer) ---
-        document.addEventListener('DOMContentLoaded', () => {
-            const revealElements = document.querySelectorAll('.scroll-reveal');
-
-            const observerOptions = {
-                root: null,
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-
-            const revealObserver = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.remove('opacity-0', 'translate-y-10');
-                        entry.target.classList.add('opacity-100', 'translate-y-0');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, observerOptions);
-
-            revealElements.forEach(element => {
-                revealObserver.observe(element);
-            });
-        });
-
-
-        // --- CONFIGURAZIONE GALLERIE ---
-        const projectGalleries = [
-            [
-                "./img/galleria/1/1.jpg", "./img/galleria/1/2.jpg", "./img/galleria/1/3.jpg", "./img/galleria/1/4.jpg",
-                "./img/galleria/1/5.jpg", "./img/galleria/1/6.jpg", "./img/galleria/1/7.jpg", "./img/galleria/1/8.jpg",
-                "./img/galleria/1/9.jpg", "./img/galleria/1/10.jpg", "./img/galleria/1/11.jpg", "./img/galleria/1/12.jpg",
-            ],
-            [
-                "./img/galleria/2/1.jpg", "./img/galleria/2/2.jpg", "./img/galleria/2/3.jpg", "./img/galleria/2/4.jpg",
-                "./img/galleria/2/5.jpg", "./img/galleria/2/6.jpg", "./img/galleria/2/7.jpg", "./img/galleria/2/8.jpg",
-                "./img/galleria/2/9.jpg", "./img/galleria/2/10.jpg", "./img/galleria/2/11.jpg", "./img/galleria/2/12.jpg",
-                "./img/galleria/2/13.jpg", "./img/galleria/2/14.jpg", "./img/galleria/2/15.jpg", "./img/galleria/2/16.jpg",
-                "./img/galleria/2/17.jpg",
-            ]
+        const PROJECTS = [
+            {
+                id: 'roslau', sector: 'wellness', status: 'realizzato',
+                title: 'Roslau Life, Beauty & SPA', place: 'Frattamaggiore (NA)', period: 'Avvio 2023',
+                figure: '2.000', figureUnit: 'm² circa',
+                facts: [['Avvio', '2023'], ['Superficie', 'circa 2.000 m²'], ['Importo', '€ 2.500.000'], ['Centrale termica', '90 kW'], ['Fotovoltaico', '95 kW']],
+                desc: [
+                    "Trasformazione di un ex edificio industriale in una struttura dedicata al benessere, alla cura della persona e ai servizi SPA. AREM ha curato l'intervento nel suo complesso: opere edili, lavorazioni interne, impianti e finiture.",
+                    "Gli ambienti comprendono piscine, vasche idromassaggio, percorsi benessere e sale trattamenti, con sistemi di circolazione, filtrazione e trattamento dell'acqua, spogliatoi, docce, locali tecnici e finiture specifiche per ambienti umidi. Un percorso scenografico con archi, materiali e illuminazione dedicata caratterizza l'identità architettonica degli spazi."
+                ],
+                tags: ['Riconversione ex industriale', 'Piscine e idromassaggio', 'Trattamento aria', 'Impianti elettrici e illuminazione', 'Reti idrico-sanitarie', 'Fotovoltaico 95 kW'],
+                cover: './img/galleria/1/web/1.jpg',
+                gallery: galleryOf(1, 12)
+            },
+            {
+                id: 'puccini', sector: 'residenziale', status: 'incorso',
+                title: 'Complesso residenziale Via Giacomo Puccini', place: 'Caivano (NA)', period: 'In corso',
+                figure: '36', figureUnit: 'appartamenti in 3 lotti',
+                facts: [['Appartamenti', '36'], ['Lotti residenziali', '3'], ['Demolizioni', '≈ 30.000 m³'], ['Scavi', '≈ 15.000 m³'], ['Classe energetica', 'A4 indicata']],
+                desc: [
+                    "Realizzazione di un complesso residenziale in tre lotti, a partire dalla demolizione integrale dei fabbricati preesistenti e dalle successive opere di scavo, con nuove fondazioni e strutture in cemento armato.",
+                    "Il progetto comprende sistemi costruttivi a secco Gyproc e Glassroc, isolamento termoacustico in lana di roccia Isover, riscaldamento radiante a pavimento e climatizzazione estiva con terminali idronici alimentati da pompa di calore. Previsti fotovoltaico con accumulo, domotica e finiture Sikkens.",
+                    "Progetto concepito senza gas: piani cottura a induzione, riscaldamento e raffrescamento affidati a sistemi elettrici con pompe di calore."
+                ],
+                tags: ['Demolizione e ricostruzione', 'Cemento armato', 'Sistemi a secco', 'Radiante a pavimento', 'Pompa di calore', 'Fotovoltaico con accumulo', 'Domotica', 'Senza gas'],
+                note: 'Cantiere in corso: le dotazioni indicate fanno parte del progetto e non sono presentate come opere già ultimate.',
+                gallery: []
+            },
+            {
+                id: 'fiume', sector: 'residenziale', status: 'realizzato',
+                title: 'Complesso residenziale Via Fiume', place: 'Frattamaggiore (NA)', period: '2021 – 2023',
+                figure: '20', figureUnit: 'appartamenti',
+                facts: [['Periodo', '2021 – 2023'], ['Consistenza', '20 appartamenti'], ['Importo lavori', '€ 4.500.000'], ['Classe energetica', 'A4 indicata']],
+                desc: [
+                    "Demolizione e ricostruzione di un complesso residenziale con sistemi costruttivi a secco, isolamento termoacustico in lana di roccia Isover e impianto radiante a pavimento.",
+                    "Il sistema a pompa di calore aria-acqua, la climatizzazione estiva, il fotovoltaico, l'ascensore e la domotica contribuiscono al comfort e all'efficienza dell'edificio."
+                ],
+                tags: ['Demolizione e ricostruzione', 'Sistemi a secco', 'Pompa di calore aria-acqua', 'Climatizzazione estiva', 'Fotovoltaico', 'Domotica'],
+                gallery: []
+            },
+            {
+                id: 'ischia', sector: 'residenziale', status: 'realizzato',
+                title: 'Villa privata', place: 'Ischia (NA)', period: '2025 – 2026',
+                figure: '1.000', figureUnit: 'm² interni',
+                facts: [['Periodo', '2025 – 2026'], ['Superfici', '≈ 1.000 m² interni + 500 m² giardino'], ['Importo lavori', '€ 1.500.000']],
+                desc: [
+                    "Ristrutturazione integrale di una villa privata con opere edili, impiantistiche, finiture interne e sistemazioni esterne. Isolamento in lana di roccia Isover e pannelli PIR, sistemi a secco Gyproc e Glassroc, vespaio aerato con elementi modulari, riscaldamento radiante, pompe di calore e raffrescamento estivo.",
+                    "Fotovoltaico con accumulo, domotica e un sistema di ricircolo forzato dell'aria con canalizzazioni integrate completano le dotazioni, insieme a pavimentazioni, illuminazione e verde delle aree esterne."
+                ],
+                tags: ['Ristrutturazione integrale', 'Isolamento Isover e PIR', 'Vespaio aerato', 'Fotovoltaico con accumulo', 'Domotica', 'Ricircolo forzato dell\'aria'],
+                gallery: []
+            },
+            {
+                id: 'viggiano', sector: 'residenziale', status: 'realizzato',
+                title: 'Complesso residenziale Via Viggiano', place: 'Caivano (NA)', period: '2023 – 2025',
+                figure: '8', figureUnit: 'appartamenti',
+                facts: [['Periodo', '2023 – 2025'], ['Consistenza', '8 appartamenti'], ['Importo lavori', '€ 1.200.000']],
+                desc: [
+                    "Completamento di un fabbricato con struttura portante già esistente. L'intervento ha incluso le tramezzature e la distribuzione interna degli otto appartamenti, le opere di completamento con sistemi a secco e l'isolamento termico interno in lana di roccia Isover.",
+                    "Completano l'opera il riscaldamento radiante a pavimento, l'impianto fotovoltaico e l'installazione di un ascensore panoramico vetrato."
+                ],
+                tags: ['Completamento', 'Sistemi a secco', 'Isolamento Isover', 'Radiante a pavimento', 'Fotovoltaico', 'Ascensore panoramico'],
+                gallery: []
+            },
+            {
+                id: 'cardito', sector: 'commerciale', status: 'incorso',
+                title: 'Locale commerciale', place: 'Cardito (NA)', period: 'Da maggio 2026',
+                figure: '450', figureUnit: 'm² interni su 3 livelli',
+                facts: [['Avvio', 'maggio 2026'], ['Superfici', '≈ 450 m² su tre livelli + 1.500 m² esterni'], ['Servizi igienici', '15 clienti + 6 personale']],
+                desc: [
+                    "Realizzazione e allestimento di un immobile commerciale con aree laboratorio, spazi per la clientela, spogliatoi e locali di servizio per il personale.",
+                    "L'intervento comprende compartimentazioni interne a secco, impianti idraulici e climatizzazione centralizzata con chiller e pompa di calore. All'esterno, parcheggio, pavimentazioni e dehors. Anche qui sono state adottate soluzioni esclusivamente elettriche, senza gas."
+                ],
+                tags: ['Sistemi a secco', 'Chiller e pompa di calore', 'Soluzioni solo elettriche', 'Parcheggio e dehors'],
+                gallery: []
+            },
+            {
+                id: 'aeronautica', sector: 'istituzionale', status: 'servizio',
+                title: 'Aeronautica Militare – Pratica di Mare', place: 'Pomezia (RM)', period: 'Servizio di manutenzione',
+                figure: 'O&M', figureUnit: 'impianti elettromeccanici',
+                facts: [['Servizio', 'Conduzione e manutenzione'], ['Ambito', 'Impianti elettromeccanici'], ['Committente', 'Aeronautica Militare']],
+                desc: [
+                    "Servizio di conduzione e manutenzione ordinaria e correttiva degli impianti elettromeccanici presso l'Aeroporto Militare di Pratica di Mare, a servizio dell'Aeronautica Militare.",
+                    "Un'esperienza che amplia il portfolio aziendale alla manutenzione in contesti infrastrutturali e istituzionali, caratterizzati da specifiche esigenze di affidabilità, sicurezza, efficienza e continuità operativa."
+                ],
+                tags: ['Manutenzione ordinaria e correttiva', 'Impianti elettromeccanici', 'Contesto istituzionale'],
+                gallery: []
+            },
+            {
+                id: 'stanzione', sector: 'residenziale', status: 'realizzato',
+                title: 'Complesso residenziale Via Massimo Stanzione', place: 'Frattamaggiore (NA)', period: '2016',
+                figure: '8', figureUnit: 'appartamenti',
+                facts: [['Periodo', '2016'], ['Consistenza', '8 appartamenti'], ['Importo lavori', '€ 2.000.000'], ['Classe energetica', 'A4 indicata']],
+                desc: [
+                    "Demolizione e ricostruzione di un complesso residenziale con nuova struttura tradizionale in cemento armato, sistemi costruttivi a secco e isolamento termoacustico in lana di roccia Isover.",
+                    "Riscaldamento radiante a pavimento abbinato a pompe di calore, impianto fotovoltaico, ascensore e impianti elettrici con serie BTicino MatixGO e Living Now."
+                ],
+                tags: ['Demolizione e ricostruzione', 'Cemento armato', 'Sistemi a secco', 'Radiante a pavimento', 'Pompe di calore', 'Fotovoltaico'],
+                note: "Esperienza antecedente alla costituzione della società.",
+                gallery: []
+            }
         ];
 
-        let currentProjectIndex = 0;
-        let currentImageIndex = 0;
+        // Galleria "Interni e dettagli residenziali"
+        const DETAILS_GALLERY = galleryOf(2, 17);
 
-        function openSlider(projectIdx) {
-            currentProjectIndex = projectIdx;
-            currentImageIndex = 0;
-            updateSliderView();
-            document.getElementById('slider-modal').classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
+        // Località per la mappa
+        const PLACES = [
+            { name: 'Cardito (NA)', label: 'Sede principale', coords: [40.9447, 14.2984], hq: true, projects: ['cardito'] },
+            { name: 'Frattamaggiore (NA)', coords: [40.9413, 14.2745], projects: ['roslau', 'fiume', 'stanzione'] },
+            { name: 'Caivano (NA)', coords: [40.9572, 14.3077], projects: ['puccini', 'viggiano'] },
+            { name: 'Ischia (NA)', coords: [40.7300, 13.9050], projects: ['ischia'] },
+            { name: 'Roma', label: 'Unità locale', coords: [41.9028, 12.4964], hq: true, projects: [] },
+            { name: 'Pomezia (RM)', coords: [41.6550, 12.4450], projects: ['aeronautica'] }
+        ];
+
+        const SECTOR_LABEL = { residenziale: 'Residenziale', wellness: 'Wellness', commerciale: 'Commerciale', istituzionale: 'Istituzionale' };
+        const STATUS_BADGE = {
+            incorso: '<span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider bg-accent text-white rounded-full px-3 py-1"><span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>Lavori in corso</span>',
+            realizzato: '',
+            servizio: '<span class="text-[10px] font-bold uppercase tracking-wider bg-white text-brand rounded-full px-3 py-1">Servizio</span>'
+        };
+        const byId = Object.fromEntries(PROJECTS.map(p => [p.id, p]));
+
+        /* ---------------- Rendering card progetti ---------------- */
+        function stripesHTML(n, max, cls = '') {
+            return `<div class="stripes ${cls}" aria-hidden="true">${range(n).map(i => `<span style="--i:${i};height:${Math.round(max * i / n)}px"></span>`).join('')}</div>`;
         }
 
-        function closeSlider() {
-            document.getElementById('slider-modal').classList.add('hidden');
+        function coverHTML(p) {
+            if (p.cover) {
+                return `<img src="${p.cover}" alt="${p.title}" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-900/80 via-transparent to-transparent"></div>`;
+            }
+            // Copertina grafica in stile brochure per i progetti senza foto
+            return `<div class="absolute inset-0 bg-brand overflow-hidden">
+                        <div class="absolute inset-0 opacity-[0.08]" style="background-image: repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 48px);"></div>
+                        <div class="absolute left-7 top-7 text-white">
+                            <div class="text-6xl font-extrabold italic leading-none">${p.figure}</div>
+                            <div class="text-[11px] uppercase tracking-[0.2em] text-white/70 mt-2">${p.figureUnit}</div>
+                        </div>
+                        <div class="absolute right-6 bottom-0 group-hover:scale-y-110 origin-bottom transition duration-500">${stripesHTML(7, 150)}</div>
+                    </div>`;
+        }
+
+        function renderProjects(filter = 'all') {
+            const grid = document.getElementById('project-grid');
+            const list = PROJECTS.filter(p => filter === 'all' || p.sector === filter || (filter === 'incorso' && p.status === 'incorso'));
+            grid.innerHTML = list.map(p => `
+                <article class="group bg-white rounded-[28px] overflow-hidden shadow-sm hover:shadow-2xl hover:shadow-brand/15 hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col" data-id="${p.id}" tabindex="0" role="button" aria-label="Dettagli ${p.title}">
+                    <div class="relative aspect-[4/3] overflow-hidden">
+                        ${coverHTML(p)}
+                        <div class="absolute top-4 right-4 flex gap-2">${STATUS_BADGE[p.status] || ''}</div>
+                        ${p.gallery.length ? `<span class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 text-xs font-medium text-white bg-black/40 backdrop-blur px-3 py-1.5 rounded-full"><i data-lucide="images" class="w-3.5 h-3.5"></i>${p.gallery.length} foto</span>` : ''}
+                    </div>
+                    <div class="p-7 flex flex-col flex-1">
+                        <div class="flex items-center gap-3 text-[11px] uppercase tracking-[0.18em] font-semibold">
+                            <span class="text-accent">${SECTOR_LABEL[p.sector]}</span><span class="text-slate-300">•</span><span class="text-slate-400">${p.period}</span>
+                        </div>
+                        <h3 class="mt-3 text-lg font-bold text-brand leading-snug">${p.title}</h3>
+                        <p class="mt-1 text-sm text-slate-500 flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i>${p.place}</p>
+                        <div class="mt-auto pt-6 flex items-center justify-between text-sm font-semibold text-brand">
+                            <span>Scopri il progetto</span>
+                            <span class="w-9 h-9 rounded-full bg-brand-50 grid place-items-center group-hover:bg-brand group-hover:text-white transition"><i data-lucide="arrow-up-right" class="w-4 h-4"></i></span>
+                        </div>
+                    </div>
+                </article>`).join('');
+            grid.querySelectorAll('[data-id]').forEach(el => {
+                el.addEventListener('click', () => openProject(el.dataset.id));
+                el.addEventListener('keydown', e => { if (e.key === 'Enter') openProject(el.dataset.id); });
+            });
+            lucide.createIcons();
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderProjects(btn.dataset.filter);
+        }));
+
+        /* ---------------- Modale progetto ---------------- */
+        function openProject(id) {
+            const p = byId[id];
+            const body = document.getElementById('project-modal-body');
+            body.innerHTML = `
+                <button onclick="closeProject()" class="absolute top-4 right-4 z-10 p-2 rounded-full bg-white/90 hover:bg-white shadow cursor-pointer" aria-label="Chiudi"><i data-lucide="x" class="w-5 h-5 text-brand"></i></button>
+                <div class="relative h-56 sm:h-72">${coverHTML(p)}
+                    <div class="absolute bottom-6 left-7 right-7 flex flex-wrap items-center gap-2">${STATUS_BADGE[p.status] || ''}<span class="text-[10px] font-bold uppercase tracking-wider bg-white/90 text-brand rounded-full px-3 py-1">${SECTOR_LABEL[p.sector]}</span></div>
+                </div>
+                <div class="p-7 sm:p-10">
+                    <h3 class="display text-2xl sm:text-3xl text-brand font-extrabold">${p.title}</h3>
+                    <p class="mt-2 text-slate-500 flex items-center gap-1.5 text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-accent"></i>${p.place}</p>
+                    <dl class="mt-7 grid grid-cols-2 sm:grid-cols-${Math.min(p.facts.length, 4)} gap-3">
+                        ${p.facts.map(([k, v]) => `<div class="rounded-2xl bg-paper p-4"><dt class="text-[10px] uppercase tracking-[0.18em] text-slate-400 font-semibold">${k}</dt><dd class="mt-1 font-bold text-brand text-sm">${v}</dd></div>`).join('')}
+                    </dl>
+                    <div class="mt-7 space-y-4 text-slate-600 leading-relaxed">${p.desc.map(d => `<p>${d}</p>`).join('')}</div>
+                    <div class="mt-6 flex flex-wrap gap-2">${p.tags.map(t => `<span class="px-3 py-1.5 rounded-full bg-brand-50 text-brand text-xs font-medium">${t}</span>`).join('')}</div>
+                    ${p.note ? `<p class="mt-6 text-xs text-slate-400 italic flex gap-2"><i data-lucide="info" class="w-4 h-4 shrink-0"></i>${p.note}</p>` : ''}
+                    ${p.gallery.length ? `
+                        <div class="mt-9">
+                            <p class="text-[11px] uppercase tracking-[0.25em] text-accent font-semibold mb-4">Galleria fotografica</p>
+                            <div class="grid grid-cols-3 sm:grid-cols-4 gap-3">
+                                ${p.gallery.map((g, i) => `<button class="aspect-square rounded-xl overflow-hidden cursor-pointer group" onclick="openLightbox('${p.id}', ${i})"><img src="${g.thumb}" alt="${p.title} – foto ${i + 1}" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500"></button>`).join('')}
+                            </div>
+                        </div>` : ''}
+                    <div class="mt-10 pt-8 border-t border-slate-100 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+                        <p class="text-sm text-slate-500">Hai un progetto simile?</p>
+                        <a href="#contatti" onclick="closeProject()" class="grad-bg text-white font-semibold px-6 py-3 rounded-full text-sm text-center">Richiedi un preventivo</a>
+                    </div>
+                </div>`;
+            document.getElementById('project-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+        function closeProject() {
+            document.getElementById('project-modal').classList.add('hidden');
             document.body.style.overflow = '';
         }
-
-        function updateSliderView() {
-            const images = projectGalleries[currentProjectIndex];
-            document.getElementById('slider-img').src = images[currentImageIndex];
-            document.getElementById('slider-counter').innerText = `Foto ${currentImageIndex + 1} di ${images.length}`;
-        }
-
-        function nextImage() {
-            const images = projectGalleries[currentProjectIndex];
-            currentImageIndex = (currentImageIndex + 1) % images.length;
-            updateSliderView();
-        }
-
-        function prevImage() {
-            const images = projectGalleries[currentProjectIndex];
-            currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
-            updateSliderView();
-        }
-
-        document.getElementById('slider-modal').addEventListener('click', function(e) {
-            if (e.target === this) closeSlider();
+        document.getElementById('project-modal').addEventListener('click', e => {
+            if (e.target.id === 'project-modal' || e.target.parentElement?.id === 'project-modal') closeProject();
         });
-		
-		// --- GESTIONE INVIO EMAIL FORM (API SERVERLESS) ---
-		document.getElementById('contact-form').addEventListener('submit', async function(e) {
-			e.preventDefault();
-			
-			const form = this;
-			const submitBtn = document.getElementById('submit-btn');
-			const successMsg = document.getElementById('success-msg');
-			
-			submitBtn.disabled = true;
-			submitBtn.innerText = "Invio in corso...";
 
-			const formData = new FormData(form);
+        /* ---------------- Lightbox ---------------- */
+        let lb = { items: [], index: 0, caption: '' };
+        function openLightbox(source, index = 0) {
+            if (source === 'details') lb = { items: DETAILS_GALLERY, index, caption: 'Interni e dettagli residenziali' };
+            else lb = { items: byId[source].gallery, index, caption: byId[source].title };
+            const thumbs = document.getElementById('lb-thumbs');
+            thumbs.innerHTML = lb.items.map((g, i) => `<button class="lb-thumb shrink-0 w-16 h-16 rounded-lg overflow-hidden opacity-50 hover:opacity-100 transition cursor-pointer" onclick="lbGo(${i})"><img src="${g.thumb}" alt="" class="w-full h-full object-cover" loading="lazy"></button>`).join('');
+            const box = document.getElementById('lightbox');
+            box.classList.remove('hidden'); box.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lbGo(index);
+        }
+        function lbGo(i) {
+            lb.index = (i + lb.items.length) % lb.items.length;
+            const img = document.getElementById('lb-img');
+            img.style.opacity = 0;
+            const src = lb.items[lb.index].full;
+            const pre = new Image();
+            pre.onload = () => { img.src = src; img.alt = `${lb.caption} – foto ${lb.index + 1}`; img.style.opacity = 1; };
+            pre.src = src;
+            document.getElementById('lb-caption').textContent = lb.caption;
+            document.getElementById('lb-counter').textContent = `${lb.index + 1} / ${lb.items.length}`;
+            document.querySelectorAll('.lb-thumb').forEach((t, k) => t.classList.toggle('active', k === lb.index));
+            document.querySelectorAll('.lb-thumb')[lb.index]?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+            // precarica la successiva
+            new Image().src = lb.items[(lb.index + 1) % lb.items.length].full;
+        }
+        function lbStep(d) { lbGo(lb.index + d); }
+        function closeLightbox() {
+            const box = document.getElementById('lightbox');
+            box.classList.add('hidden'); box.classList.remove('flex');
+            if (document.getElementById('project-modal').classList.contains('hidden')) document.body.style.overflow = '';
+        }
+        document.getElementById('lb-stage').addEventListener('click', e => { if (e.target.id === 'lb-stage') closeLightbox(); });
+        // swipe su mobile
+        (() => {
+            let x0 = null;
+            const st = document.getElementById('lb-stage');
+            st.addEventListener('touchstart', e => x0 = e.touches[0].clientX, { passive: true });
+            st.addEventListener('touchend', e => {
+                if (x0 === null) return;
+                const dx = e.changedTouches[0].clientX - x0;
+                if (Math.abs(dx) > 40) lbStep(dx < 0 ? 1 : -1);
+                x0 = null;
+            });
+        })();
+        document.addEventListener('keydown', e => {
+            const lbOpen = !document.getElementById('lightbox').classList.contains('hidden');
+            if (lbOpen) {
+                if (e.key === 'ArrowRight') lbStep(1);
+                if (e.key === 'ArrowLeft') lbStep(-1);
+                if (e.key === 'Escape') closeLightbox();
+            } else if (e.key === 'Escape') closeProject();
+        });
 
-			try {
-				const response = await fetch("https://api.web3forms.com/submit", {
-					method: "POST",
-					body: formData
-				});
-				
-				const result = await response.json();
+        /* ---------------- Galleria dettagli ---------------- */
+        document.getElementById('details-gallery').innerHTML = DETAILS_GALLERY.map((g, i) => `
+            <button class="block w-full break-inside-avoid rounded-2xl overflow-hidden cursor-pointer group relative" onclick="openLightbox('details', ${i})">
+                <img src="${g.thumb}" alt="Finiture residenziali AREM – foto ${i + 1}" loading="lazy" class="w-full h-auto group-hover:scale-105 transition duration-700">
+                <span class="absolute inset-0 bg-brand/0 group-hover:bg-brand/30 transition grid place-items-center"><i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition"></i></span>
+            </button>`).join('');
 
-				if (response.status === 200 || result.success) {
-					successMsg.classList.remove('hidden');
-					form.reset();
-				} else {
-					alert("Oops! Qualcosa è andato storto: " + (result.message || "Riprova più tardi."));
-					submitBtn.disabled = false;
-					submitBtn.innerText = "Invia Messaggio";
-				}
-			} catch (error) {
-				console.error("Errore di rete:", error);
-				alert("Errore di connessione. Controlla la tua rete e riprova.");
-				submitBtn.disabled = false;
-				submitBtn.innerText = "Invia Messaggio";
-			}
-		});
+        /* ---------------- Mappa ---------------- */
+        function initMap() {
+            const list = document.getElementById('places-list');
+            list.innerHTML = PLACES.map((pl, i) => `
+                <li><button data-place="${i}" class="w-full text-left flex items-start gap-3 p-3 rounded-xl hover:bg-paper transition cursor-pointer">
+                    <span class="mt-1 w-2.5 h-2.5 rounded-full shrink-0 ${pl.hq ? 'bg-brand' : 'grad-bg'}"></span>
+                    <span><span class="font-semibold text-brand">${pl.name}</span>${pl.label ? ` <span class="text-[10px] uppercase tracking-wider text-slate-400 ml-1">${pl.label}</span>` : ''}
+                    ${pl.projects.length ? `<span class="block text-xs text-slate-500 mt-0.5">${pl.projects.map(id => byId[id].title).join(' · ')}</span>` : ''}</span>
+                </button></li>`).join('');
+
+            if (typeof L === 'undefined') return;
+            const map = L.map('map', { scrollWheelZoom: false, zoomControl: true }).setView([41.3, 13.4], 8);
+            L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+                maxZoom: 18,
+                className: 'map-tiles'
+            }).addTo(map);
+            const markers = PLACES.map(pl => {
+                const icon = L.divIcon({ className: '', html: `<div class="map-pin ${pl.hq ? 'hq' : ''}"><span>${pl.projects.length || '★'}</span></div>`, iconSize: [34, 34], iconAnchor: [17, 34], popupAnchor: [0, -32] });
+                const html = `<p style="font-weight:700;color:#2F3F8E;margin:0">${pl.name}</p>${pl.label ? `<p style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#E85331;margin:2px 0 0">${pl.label}</p>` : ''}
+                    ${pl.projects.map(id => `<a href="#progetti" onclick="openProject('${id}');return false;" style="display:block;font-size:12px;color:#334;margin-top:6px;text-decoration:underline">${byId[id].title}</a>`).join('')}`;
+                return L.marker(pl.coords, { icon }).addTo(map).bindPopup(html);
+            });
+            map.fitBounds(L.latLngBounds(PLACES.map(p => p.coords)).pad(0.15));
+            list.querySelectorAll('[data-place]').forEach(b => b.addEventListener('click', () => {
+                const i = +b.dataset.place;
+                map.flyTo(PLACES[i].coords, 12, { duration: 1 });
+                markers[i].openPopup();
+            }));
+            setTimeout(() => map.invalidateSize(), 300);
+        }
+
+        /* ---------------- UI generale ---------------- */
+        // Header al passaggio
+        const header = document.getElementById('site-header');
+        const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+        window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+        // Menu mobile
+        const mm = document.getElementById('mobile-menu');
+        document.getElementById('menu-btn').addEventListener('click', () => { mm.classList.toggle('hidden'); header.classList.add('scrolled'); });
+        mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mm.classList.add('hidden')));
+
+        // Reveal + contatori
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(en => {
+                if (!en.isIntersecting) return;
+                en.target.classList.add('in');
+                en.target.querySelectorAll('.counter:not([data-plain])').forEach(c => {
+                    const to = +c.dataset.to; const t0 = performance.now(); const dur = 1400;
+                    const tick = (t) => { const k = Math.min(1, (t - t0) / dur); c.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); };
+                    requestAnimationFrame(tick);
+                });
+                io.unobserve(en.target);
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Invio form (Web3Forms)
+        document.getElementById('contact-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const btn = document.getElementById('submit-btn');
+            btn.disabled = true; btn.textContent = 'Invio in corso...';
+            try {
+                const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(this) });
+                const out = await res.json();
+                if (res.ok && out.success) {
+                    const ok = document.getElementById('success-msg');
+                    ok.classList.remove('hidden'); ok.classList.add('flex');
+                    this.reset();
+                } else {
+                    alert('Oops! Qualcosa è andato storto: ' + (out.message || 'riprova più tardi.'));
+                }
+            } catch (err) {
+                alert('Errore di connessione. Riprova oppure contattaci telefonicamente.');
+            }
+            btn.disabled = false; btn.innerHTML = 'Invia richiesta';
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProjects();
+            lucide.createIcons();
+            document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+            initMap();
+        });
     </script>
 </body>
 </html>
