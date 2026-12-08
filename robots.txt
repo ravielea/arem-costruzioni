@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ravielea.github.io/arem-costruzioni/sitemap.xml
